@@ -1,91 +1,101 @@
 {
- "atualizado": "24/11/2026",
- "musicas": [
-  {
-   "n": 1,
-   "nome": "Olho no Olho",
-   "versao": "M9.2",
-   "status": "finalizada",
-   "mp3": "1uQNL9um6oaZldTb2oSkqVDuVUueaPf1o",
-   "wav": "10nJR1F9y0NtiqD9i9wwwbhKiS1ozNnLQ",
-   "ouvir": "audio/olho-no-olho-m9-2.mp3",
-   "novo": "2026-11-25"
-  },
-  {
-   "n": 2,
-   "nome": "Tão Linda e Tão Louca",
-   "versao": "M3",
-   "status": "finalizada",
-   "mp3": "1TLlXPvbG9PbH2dGCFvw2-gfeK2cNJ_ZY",
-   "wav": "1siiaZI4T6GhY8teknHB5rmoMlUexANri",
-   "ouvir": "audio/tao-linda-m3.mp3"
-  },
-  {
-   "n": 3,
-   "nome": "Isca",
-   "versao": "M2",
-   "status": "finalizada",
-   "mp3": "1foA8b1--QPMAuNIgGEJyJMmR65EL72km",
-   "wav": "1YZn6D5VK4RWl9Eoi-tUhA8xklZZQ1bru",
-   "ouvir": "audio/isca-m2.mp3"
-  },
-  {
-   "n": 4,
-   "nome": "Carla",
-   "versao": "M6",
-   "status": "finalizada",
-   "mp3": "1-MfZgoih8rakC4rbea-QcW04THUae4Im",
-   "wav": "1gGXQvPpdLCTDbxdIv9_iYwV94OE2HGh3",
-   "ouvir": "audio/carla-m6.mp3"
-  },
-  {
-   "n": 5,
-   "nome": "Cabeça Voando",
-   "versao": "M3.1",
-   "status": "finalizada",
-   "mp3": "1w7KARURSZWbG44ZT2VHLYSa18Th9XWQR",
-   "wav": "1zSc5fcgE3U8cu_C4wZY1KzyozW6T0wBv",
-   "ouvir": "audio/cabeca-m3-1.mp3",
-   "novo": "2026-11-24"
-  },
-  {
-   "n": 6,
-   "nome": "Turbinada",
-   "versao": "M3.1",
-   "status": "finalizada",
-   "mp3": "10T5i7JHHeMW-9pkhykkPmhnHoK5ayi4z",
-   "wav": "13FXnIxRWnNnd4zebxB_pg1qLqRtz8OUl",
-   "ouvir": "audio/turbinada-m3-1.mp3",
-   "novo": "2026-11-24"
-  },
-  {
-   "n": 7,
-   "nome": "Chorei na Cavalgada",
-   "versao": "M2",
-   "status": "previa",
-   "mp3": "1ZhUGeWp7UFgWMDM87J11FrY6CC0Ett58",
-   "wav": "1FX4ji8V2itftgWRg51s-DQntdxBcYkES",
-   "ouvir": "audio/chorei-m2.mp3"
-  },
-  {
-   "n": 8,
-   "nome": "Voltei pro Piseiro",
-   "versao": "M2",
-   "status": "finalizada",
-   "mp3": "19Ps2inCnR8UPDO5I8u8l83NpnnmfHt5H",
-   "wav": "1mHB0QWpprAImjbr98t-ceet3DUUp6Tgv",
-   "ouvir": "audio/voltei-m2.mp3"
-  },
-  {
-   "n": 9,
-   "nome": "Love a Queima Roupa",
-   "status": "arquivos"
-  },
-  {
-   "n": 10,
-   "nome": "10ª música",
-   "status": "arquivos"
-  }
- ],
- "envio_url": "https://script.google.com/macros/s/AKfycbxB84gVMIH1AbQ4jGnEBnaK5kacSRgePgAMtxhatydv_McmRSsJimQ7pESC4QS8dwyl/exec"
+  "atualizado": "19/12/2026",
+  "musicas": [
+    {
+      "n": "★",
+      "nome": "Olho no Olho (Ao vivo)",
+      "versao": "M10",
+      "status": "finalizada",
+      "mp3": "1UHa4MYJGGVy3vCLCCrvQ-OMuZdDcCPOW",
+      "wav": "1-6Dv-EuCcB6lXVpzZv9rJIpzjIUlatiV",
+      "ouvir": "audio/olho-no-olho-ao-vivo-m10.mp3",
+      "novo": "2026-12-19"
+    },
+    {
+      "n": 1,
+      "nome": "Olho no Olho",
+      "versao": "M9.2",
+      "status": "finalizada",
+      "mp3": "1uQNL9um6oaZldTb2oSkqVDuVUueaPf1o",
+      "wav": "10nJR1F9y0NtiqD9i9wwwbhKiS1ozNnLQ",
+      "ouvir": "audio/olho-no-olho-m9-2.mp3",
+      "novo": "2026-11-25"
+    },
+    {
+      "n": 2,
+      "nome": "Tão Linda e Tão Louca",
+      "versao": "M3",
+      "status": "finalizada",
+      "mp3": "1TLlXPvbG9PbH2dGCFvw2-gfeK2cNJ_ZY",
+      "wav": "1siiaZI4T6GhY8teknHB5rmoMlUexANri",
+      "ouvir": "audio/tao-linda-m3.mp3"
+    },
+    {
+      "n": 3,
+      "nome": "Isca",
+      "versao": "M2",
+      "status": "finalizada",
+      "mp3": "1foA8b1--QPMAuNIgGEJyJMmR65EL72km",
+      "wav": "1YZn6D5VK4RWl9Eoi-tUhA8xklZZQ1bru",
+      "ouvir": "audio/isca-m2.mp3"
+    },
+    {
+      "n": 4,
+      "nome": "Carla",
+      "versao": "M6",
+      "status": "finalizada",
+      "mp3": "1-MfZgoih8rakC4rbea-QcW04THUae4Im",
+      "wav": "1gGXQvPpdLCTDbxdIv9_iYwV94OE2HGh3",
+      "ouvir": "audio/carla-m6.mp3"
+    },
+    {
+      "n": 5,
+      "nome": "Cabeça Voando",
+      "versao": "M3.1",
+      "status": "finalizada",
+      "mp3": "1w7KARURSZWbG44ZT2VHLYSa18Th9XWQR",
+      "wav": "1zSc5fcgE3U8cu_C4wZY1KzyozW6T0wBv",
+      "ouvir": "audio/cabeca-m3-1.mp3",
+      "novo": "2026-11-24"
+    },
+    {
+      "n": 6,
+      "nome": "Turbinada",
+      "versao": "M3.1",
+      "status": "finalizada",
+      "mp3": "10T5i7JHHeMW-9pkhykkPmhnHoK5ayi4z",
+      "wav": "13FXnIxRWnNnd4zebxB_pg1qLqRtz8OUl",
+      "ouvir": "audio/turbinada-m3-1.mp3",
+      "novo": "2026-11-24"
+    },
+    {
+      "n": 7,
+      "nome": "Chorei na Cavalgada",
+      "versao": "M2",
+      "status": "previa",
+      "mp3": "1ZhUGeWp7UFgWMDM87J11FrY6CC0Ett58",
+      "wav": "1FX4ji8V2itftgWRg51s-DQntdxBcYkES",
+      "ouvir": "audio/chorei-m2.mp3"
+    },
+    {
+      "n": 8,
+      "nome": "Voltei pro Piseiro",
+      "versao": "M2",
+      "status": "finalizada",
+      "mp3": "19Ps2inCnR8UPDO5I8u8l83NpnnmfHt5H",
+      "wav": "1mHB0QWpprAImjbr98t-ceet3DUUp6Tgv",
+      "ouvir": "audio/voltei-m2.mp3"
+    },
+    {
+      "n": 9,
+      "nome": "Love a Queima Roupa",
+      "status": "arquivos"
+    },
+    {
+      "n": 10,
+      "nome": "10ª música",
+      "status": "arquivos"
+    }
+  ],
+  "envio_url": "https://script.google.com/macros/s/AKfycbxB84gVMIH1AbQ4jGnEBnaK5kacSRgePgAMtxhatydv_McmRSsJimQ7pESC4QS8dwyl/exec"
 }
