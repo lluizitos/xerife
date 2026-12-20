@@ -48,17 +48,6 @@ button:focus-visible,.btn:focus-visible,label.drop:focus-within{outline:2px soli
 .btn.gold small{color:#5a3f10}
 .btn[disabled]{opacity:.5;cursor:default}
 .song.playing{border-color:var(--gold)}
-.vs{margin-top:18px;border-color:#5a4420}
-.vs-h{display:flex;gap:12px;align-items:center;width:100%;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;cursor:pointer}
-.vs-h .seta{flex:none;width:46px;height:46px;border-radius:50%;background:var(--gold);color:#1b1408;display:grid;place-items:center}
-.vs-h .seta svg{width:22px;height:22px;transition:transform .2s}
-.vs-h[aria-expanded=true] .seta svg{transform:rotate(180deg)}
-.vs-list{margin-top:6px}
-.vs-i{border-top:1px solid var(--line);padding:12px 0}
-.vs-i:last-child{padding-bottom:0}
-.vs-i .play{width:42px;height:42px}
-.vs-i .btns{margin-top:10px}.vs-i .btn{padding:8px}
-.vs-i.playing .name{color:var(--gold)}
 .fb{margin-top:12px;border-left:3px solid var(--gold);background:#16191d;border-radius:0 10px 10px 0;padding:10px 12px;font-size:13.5px;line-height:1.5}
 .fb .who{color:var(--gold);font-weight:600;font-size:12px;letter-spacing:.06em;text-transform:uppercase;margin-bottom:4px}
 .fb ul{margin:4px 0 0;padding-left:18px}
@@ -95,7 +84,6 @@ footer{color:var(--dim);font-size:12px;margin-top:26px;text-align:center}
     <div class="sub">Toque no play para ouvir aqui. MP3 e WAV baixam direto no celular.</div>
     <div class="count" id="count"></div>
   </header>
-  <div id="vs"></div>
   <div class="list" id="list"></div>
 
   <h2>Mandar arquivos</h2>
@@ -124,7 +112,6 @@ fetch("musicas.json?v="+Date.now()).then(r=>r.json()).then(d=>{
   const c={finalizada:0,previa:0,aprovada:0,enviada:0,finalizando:0,arquivos:0};d.musicas.forEach(m=>c[m.status]++);
   const ct=document.getElementById("count");
   [["finalizada","finalizadas"],["previa","em prévia"],["aprovada","aprovadas"],["enviada","com você"],["finalizando","finalizando"],["arquivos","esperando arquivos"]].forEach(([k,l])=>{if(c[k]){const s=el("span");s.append(el("b",null,c[k]+" "),document.createTextNode(l));ct.append(s)}});
-  if(d.vs)document.getElementById("vs").append(blocoVS(d.vs));
   const list=document.getElementById("list");
   d.musicas.forEach(m=>{
     const card=el("div","song");const row=el("div","row");
@@ -151,31 +138,6 @@ fetch("musicas.json?v="+Date.now()).then(r=>r.json()).then(d=>{
   if(d.feedback_geral)document.getElementById("geral").append(feedback(d.feedback_geral));
   document.getElementById("foot").textContent="Atualizado em "+d.atualizado;
 });
-
-function botoes(m,l1,s1,l2,s2){
-  const bt=el("div","btns");
-  [["mp3",l1,s1],["wav",l2,s2]].forEach(([k,l,s])=>{if(!m[k])return;
-    const a=el("a","btn");a.href=dl(m[k]);a.rel="noopener";a.append(document.createTextNode(l));if(s)a.append(el("small",null,s));bt.append(a)});
-  return bt;
-}
-function blocoVS(v){
-  const box=el("section","box vs");
-  const h=el("button","vs-h");h.type="button";h.setAttribute("aria-expanded","false");h.setAttribute("aria-controls","vs-list");
-  const info=el("span","info");const nm=el("span","name",v.nome);nm.style.display="block";
-  const mt=el("span","meta");mt.append(el("span",null,v.itens.length+" músicas · toque para abrir"));info.append(nm,mt);
-  const st=el("span","seta");st.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>';
-  h.append(info,st);
-  const ls=el("div","vs-list");ls.id="vs-list";ls.hidden=true;
-  const todas=botoes(v.todas,"Baixar todas em MP3",v.todas.mp3_tam,"Baixar todas em WAV",v.todas.wav_tam);todas.style.margin="12px 0 14px";
-  todas.querySelectorAll(".btn").forEach(b=>b.classList.add("gold"));ls.append(todas);
-  v.itens.forEach(m=>{
-    const it=el("div","vs-i");const row=el("div","row");row.append(el("div","n",m.n));
-    const i=el("div","info");i.append(el("div","name",m.nome));const me=el("div","meta");me.append(el("span",null,m.dur));i.append(me);row.append(i);
-    const b=el("button","play");b.type="button";b.innerHTML=PLAY;b.setAttribute("aria-label","Ouvir "+m.nome);b.onclick=()=>toggle(m,it,b);row.append(b);
-    it.append(row,botoes(m,"MP3","","WAV",""));ls.append(it)});
-  h.onclick=()=>{const abrir=ls.hidden;ls.hidden=!abrir;h.setAttribute("aria-expanded",abrir);mt.firstChild.textContent=v.itens.length+" músicas · toque para "+(abrir?"fechar":"abrir")};
-  box.append(h,ls);return box;
-}
 
 function feedback(f){
   const b=el("div","fb");b.append(el("div","who","Retorno do Luiz"));
@@ -238,7 +200,7 @@ function toggle(m,card,b){
   if(cur&&cur.m===m){if(audio.paused)audio.play();else audio.pause();return}
   if(cur){cur.card.classList.remove("playing");cur.b.innerHTML=PLAY}
   cur={m,card,b};card.classList.add("playing");
-  audio.src=m.ouvir||dl(m.mp3);document.getElementById("now").textContent=m.versao?m.nome+" ("+m.versao+")":m.nome;
+  audio.src=m.ouvir||dl(m.mp3);document.getElementById("now").textContent=m.nome+" ("+m.versao+")";
   document.getElementById("bar").hidden=false;audio.play().catch(()=>{});
 }
 audio.onplay=()=>{if(cur)cur.b.innerHTML=PAUSE};
