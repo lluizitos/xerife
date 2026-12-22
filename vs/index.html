@@ -93,7 +93,8 @@ audio{width:100%;height:40px}
 .edit label{font-weight:600}
 .msg{font-size:13.5px;line-height:1.45;color:var(--muted)}.msg:empty{display:none}
 .msg.err{color:var(--err)}.msg.ok{color:var(--ok)}
-.er{display:grid;grid-template-columns:48px 1fr;gap:8px;align-items:center}
+.er{display:grid;grid-template-columns:48px 1fr auto;gap:8px;align-items:center}
+.er .play{width:44px;height:44px;text-decoration:none}
 .er input{width:100%;min-width:0;height:44px;background:#16191d;border:1px solid var(--line);border-radius:10px;color:var(--fg);font:inherit;font-size:16px;padding:0 10px}
 .er .pos{text-align:center;padding:0;font-weight:600}
 .er .tools{grid-column:1/-1;display:flex;gap:8px}
@@ -212,7 +213,10 @@ function cartaoEdicao(m,k){
   const bt=(x,l,f,c,d)=>{const b=el("button","btn"+(c?" "+c:""),x);b.type="button";b.setAttribute("aria-label",l+" "+m.nome);b.disabled=!!d;b.onclick=f;return b};
   tools.append(bt("↑","Subir",()=>mover(k,k-1),"",k===0),bt("↓","Descer",()=>mover(k,k+1),"",k===lista.length-1),t,
     bt("Tirar","Tirar",()=>{lista.splice(k,1);mexeu=true;desenhar()},"rm"));
-  g.append(pos,nome,tools);card.append(g);return card;
+  const v=vs[m.vs];let pb=null;
+  if(v){pb=el("button","play");pb.type="button";pb.innerHTML=PLAY;pb.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,pb)}
+  else if(m.yt){pb=el("a","play");pb.href="https://www.youtube.com/watch?v="+m.yt;pb.target="_blank";pb.rel="noopener";pb.innerHTML=PLAY;pb.setAttribute("aria-label","Ouvir "+m.nome+" no YouTube")}
+  g.append(pos,nome);if(pb)g.append(pb);g.append(tools);card.append(g);return card;
 }
 function desenhar(){
   $("list").replaceChildren(...lista.map((m,k)=>editando?cartaoEdicao(m,k):cartao(m,k+1)));
