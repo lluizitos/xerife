@@ -101,6 +101,8 @@ audio{width:100%;height:40px}
 .er .tools input{flex:1;text-align:center}
 .er .tools input.falta{border-color:var(--err)}
 .er .tools .btn{flex:none;width:48px;height:44px;padding:0;font-size:18px}
+.er select{grid-column:1/-1;width:100%;height:44px;background:#16191d;border:1px solid var(--line);border-radius:10px;color:var(--fg);font:inherit;font-size:16px;padding:0 10px}
+.er select.mudou{border-color:var(--gold);color:var(--gold)}
 .er .tools .btn.rm{width:auto;padding:0 14px;font-size:14px;color:var(--err)}
 .save{position:sticky;bottom:12px;display:flex;gap:8px;margin-top:14px;z-index:2}
 .save .btn{padding:14px 8px;box-shadow:0 6px 20px #0009}
@@ -175,6 +177,7 @@ let vs={},vsOrdem=[],rep={rev:0,itens:[]},lista=[],editando=false,mexeu=false,le
 const mmss=s=>{s=Math.round(s||0);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,"0");return h?h+":"+String(m).padStart(2,"0")+":"+x:m+":"+x};
 function seg(t){t=String(t).trim().replace(/[.,;h ]/g,":");if(!/^\d+(:\d{1,2}){0,2}$/.test(t))return 0;const p=t.split(":").map(Number);return p.length===1?p[0]*60:p.reduce((a,b)=>a*60+b,0)}
 const copia=a=>a.map(m=>({...m}));
+function tomTxt(n){if(!n)return "Tom original";const a=Math.abs(n),i=Math.floor(a/2),q=(i||"")+(a%2?"½":"");return q+(a>2?" tons ":" tom ")+(n<0?"abaixo":"acima")}
 function dizer(id,x,c){const e=$(id);e.textContent=x||"";e.className="msg"+(c?" "+c:"")}
 
 function total(){
@@ -188,7 +191,7 @@ function ligaAudio(v,card,b){
 }
 function cartao(m,n){
   const v=vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
-  row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));
+  row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));
   i.append(el("div","name",m.nome||"Sem nome"),me);row.append(i);card.append(row);
   if(v){
     const b=el("button","play");b.type="button";b.innerHTML=PLAY;b.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,b);row.append(b);
@@ -216,7 +219,10 @@ function cartaoEdicao(m,k){
   const v=vs[m.vs];let pb=null;
   if(v){pb=el("button","play");pb.type="button";pb.innerHTML=PLAY;pb.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,pb)}
   else if(m.yt){pb=el("a","play");pb.href="https://www.youtube.com/watch?v="+m.yt;pb.target="_blank";pb.rel="noopener";pb.innerHTML=PLAY;pb.setAttribute("aria-label","Ouvir "+m.nome+" no YouTube")}
-  g.append(pos,nome);if(pb)g.append(pb);g.append(tools);card.append(g);return card;
+  const st=el("select",m.tom?"mudou":"");st.setAttribute("aria-label","Tom de "+m.nome);
+  for(let n=6;n>=-6;n--){const o=el("option",null,tomTxt(n));o.value=n;if(n===(m.tom||0))o.selected=true;st.append(o)}
+  st.onchange=()=>{const n=+st.value;if(n)m.tom=n;else delete m.tom;st.className=n?"mudou":"";mexeu=true};
+  g.append(pos,nome);if(pb)g.append(pb);g.append(tools,st);card.append(g);return card;
 }
 function desenhar(){
   $("list").replaceChildren(...lista.map((m,k)=>editando?cartaoEdicao(m,k):cartao(m,k+1)));
