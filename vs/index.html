@@ -172,7 +172,7 @@ audio.onpause=()=>{if(cur)cur.b.innerHTML=PLAY};
 
 const API="https://script.google.com/macros/s/AKfycbxB84gVMIH1AbQ4jGnEBnaK5kacSRgePgAMtxhatydv_McmRSsJimQ7pESC4QS8dwyl/exec";
 const GUARDA="xerife-repertorio";
-let vs={},vsOrdem=[],rep={rev:0,itens:[]},lista=[],editando=false,mexeu=false,lendo=false,pronto=false;
+let sit={},vs={},vsOrdem=[],rep={rev:0,itens:[]},lista=[],editando=false,mexeu=false,lendo=false,pronto=false;
 
 const mmss=s=>{s=Math.round(s||0);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,"0");return h?h+":"+String(m).padStart(2,"0")+":"+x:m+":"+x};
 function seg(t){t=String(t).trim().replace(/[.,;h ]/g,":");if(!/^\d+(:\d{1,2}){0,2}$/.test(t))return 0;const p=t.split(":").map(Number);return p.length===1?p[0]*60:p.reduce((a,b)=>a*60+b,0)}
@@ -191,7 +191,7 @@ function ligaAudio(v,card,b){
 }
 function cartao(m,n){
   const v=vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
-  row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));
+  row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));const sx=sit[m.vs||m.yt];if(sx)me.append(el("span","tag t-enviada",sx));
   i.append(el("div","name",m.nome||"Sem nome"),me);row.append(i);card.append(row);
   if(v){
     const b=el("button","play");b.type="button";b.innerHTML=PLAY;b.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,b);row.append(b);
@@ -319,6 +319,7 @@ fetch("vs.json?v="+Date.now()).then(r=>r.json()).then(async v=>{
   const h=el("h2",null,"Baixar os VS prontos"),t=botoes(v.todas,"Todas em MP3",v.todas.mp3_tam,"Todas em WAV",v.todas.wav_tam);
   t.querySelectorAll(".btn").forEach(b=>b.classList.add("gold"));$("todas").append(h,t);
   $("foot").textContent="VS atualizados em "+v.atualizado;
+  try{sit=await (await fetch("status.json?v="+Date.now())).json()}catch(e){}
   let g=null;try{g=JSON.parse(localStorage.getItem(GUARDA))}catch(e){}
   aplicar(g);
   for(let k=0;k<2&&!pronto;k++)try{
