@@ -2,6 +2,54 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Lepo Lepo",
+   "slug": "lepo-lepo",
+   "arquivo": "lepo-lepo-m1.mp3",
+   "seg": 198,
+   "quando": 1798056014.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\14-lepo-lepo\\Lepo Lepo (FIN recall bateria) (M2).rpp",
+   "inativa": false,
+   "recal": [
+    "Bateria geral aumentada 3 dB"
+   ],
+   "casa": "lepo",
+   "vsOrig": "",
+   "obs": "M2: ouvir de novo"
+  },
+  {
+   "nome": "Pilantra e Meio",
+   "slug": "pilantra-e-meio",
+   "arquivo": "pilantra-e-meio-m1.mp3",
+   "seg": 179,
+   "quando": 1798055702.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN recall sax) (M2).rpp",
+   "inativa": false,
+   "recal": [
+    "Sax abaixado 2 dB"
+   ],
+   "casa": "pilantra",
+   "vsOrig": "vs-09-pilantra-e-meio",
+   "obs": "M2: ouvir de novo"
+  },
+  {
+   "nome": "Tão Linda e Tão Louca",
+   "slug": "tao-linda-e-tao-louca",
+   "arquivo": "tao-linda-e-tao-louca-m1.mp3",
+   "seg": 181,
+   "quando": 1798055522.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "",
+   "inativa": false,
+   "recal": [
+    "Voz só no início, tirada da gravação"
+   ],
+   "casa": "tao linda",
+   "vsOrig": "vs-07-tao-linda-e-tao-louca",
+   "obs": "M2: ouvir de novo"
+  },
+  {
    "nome": "Flash",
    "slug": "flash",
    "arquivo": "flash-m1.mp3",
@@ -127,20 +175,6 @@
    "obs": ""
   },
   {
-   "nome": "Pilantra e Meio",
-   "slug": "pilantra-e-meio",
-   "arquivo": "pilantra-e-meio-m1.mp3",
-   "seg": 179,
-   "quando": 1798046408.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "pilantra",
-   "vsOrig": "vs-09-pilantra-e-meio",
-   "obs": "áudio de origem trocado por um melhor"
-  },
-  {
    "nome": "Chuva de Arroz",
    "slug": "chuva-de-arroz",
    "arquivo": "chuva-de-arroz-m1.mp3",
@@ -179,20 +213,6 @@
    "inativa": false,
    "recal": [],
    "casa": "fato",
-   "vsOrig": "",
-   "obs": "áudio de origem trocado por um melhor"
-  },
-  {
-   "nome": "Lepo Lepo",
-   "slug": "lepo-lepo",
-   "arquivo": "lepo-lepo-m1.mp3",
-   "seg": 198,
-   "quando": 1798045428.0,
-   "medida": "−10,2 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\14-lepo-lepo\\Lepo Lepo (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "lepo",
    "vsOrig": "",
    "obs": "áudio de origem trocado por um melhor"
   },
@@ -236,20 +256,6 @@
    "recal": [],
    "casa": "calcinha",
    "vsOrig": "",
-   "obs": ""
-  },
-  {
-   "nome": "Tão Linda e Tão Louca",
-   "slug": "tao-linda-e-tao-louca",
-   "arquivo": "tao-linda-e-tao-louca-m1.mp3",
-   "seg": 181,
-   "quando": 1798025654.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "",
-   "inativa": false,
-   "recal": [],
-   "casa": "tao linda",
-   "vsOrig": "vs-07-tao-linda-e-tao-louca",
    "obs": ""
   },
   {
