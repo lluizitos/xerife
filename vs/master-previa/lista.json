@@ -2,6 +2,18 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Eu Me Apaixonei",
+   "slug": "eu-me-apaixonei",
+   "arquivo": "eu-me-apaixonei-m1.mp3",
+   "seg": 191,
+   "quando": 1798025576.0,
+   "medida": "−9,8 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/05-eu-me-apaixonei/Eu Me Apaixonei (baixo -5 dB) (M1).rpp",
+   "casa": "eu me apaixonei",
+   "vsOrig": "",
+   "obs": "grave (60–120 Hz) ainda 4 dB acima das outras: conferir bumbo e baixo"
+  },
+  {
    "nome": "Vai Matar Papai",
    "slug": "vai-matar-papai",
    "arquivo": "vai-matar-papai-m1.mp3",
