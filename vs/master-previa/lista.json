@@ -2,6 +2,38 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Turbinada",
+   "slug": "turbinada",
+   "arquivo": "turbinada-m1.mp3",
+   "seg": 150,
+   "quando": 1798049584.0,
+   "medida": "−9,8 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\VS Xerife (Repertorio 19-12).rpp",
+   "inativa": false,
+   "recal": [
+    "Terça e vozes removidas"
+   ],
+   "casa": "turbinada",
+   "vsOrig": "vs-08-turbinada",
+   "obs": "M2: só instrumental, ouvir de novo"
+  },
+  {
+   "nome": "Olho no Olho",
+   "slug": "olho-no-olho",
+   "arquivo": "olho-no-olho-m1.mp3",
+   "seg": 150,
+   "quando": 1798049502.0,
+   "medida": "−9,8 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\VS Xerife (Repertorio 19-12).rpp",
+   "inativa": false,
+   "recal": [
+    "Removi a contagem do início e abaixei o delay"
+   ],
+   "casa": "olho no olho",
+   "vsOrig": "vs-03-olho-no-olho",
+   "obs": "master do Luiz (M2)"
+  },
+  {
    "nome": "Flash",
    "slug": "flash",
    "arquivo": "flash-m1.mp3",
@@ -207,20 +239,6 @@
    "obs": ""
   },
   {
-   "nome": "Turbinada",
-   "slug": "turbinada",
-   "arquivo": "turbinada-m1.mp3",
-   "seg": 150,
-   "quando": 1798025660.0,
-   "medida": "−9,8 LUFS",
-   "rpp": "",
-   "inativa": false,
-   "recal": [],
-   "casa": "turbinada",
-   "vsOrig": "vs-08-turbinada",
-   "obs": ""
-  },
-  {
    "nome": "Tão Linda e Tão Louca",
    "slug": "tao-linda-e-tao-louca",
    "arquivo": "tao-linda-e-tao-louca-m1.mp3",
@@ -246,20 +264,6 @@
    "recal": [],
    "casa": "isca",
    "vsOrig": "vs-04-isca",
-   "obs": ""
-  },
-  {
-   "nome": "Olho no Olho",
-   "slug": "olho-no-olho",
-   "arquivo": "olho-no-olho-m1.mp3",
-   "seg": 154,
-   "quando": 1798025634.0,
-   "medida": "−9,8 LUFS",
-   "rpp": "",
-   "inativa": false,
-   "recal": [],
-   "casa": "olho no olho",
-   "vsOrig": "vs-03-olho-no-olho",
    "obs": ""
   }
  ]
