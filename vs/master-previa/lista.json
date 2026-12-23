@@ -2,6 +2,19 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Pilantra e Meio",
+   "slug": "pilantra-e-meio",
+   "arquivo": "pilantra-e-meio-m1.mp3",
+   "seg": 179,
+   "quando": 1798046408.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
+   "casa": "pilantra",
+   "vsOrig": "vs-09-pilantra-e-meio",
+   "obs": "áudio de origem trocado por um melhor"
+  },
+  {
    "nome": "Vida Mais ou Menos",
    "slug": "vida-mais-ou-menos",
    "arquivo": "vida-mais-ou-menos-m1.mp3",
@@ -221,19 +234,6 @@
    "casa": "olho no olho",
    "vsOrig": "vs-03-olho-no-olho",
    "obs": ""
-  },
-  {
-   "nome": "Pilantra e Meio",
-   "slug": "pilantra-e-meio",
-   "arquivo": "pilantra-e-meio-m1.mp3",
-   "seg": 179,
-   "quando": 1798026478.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": true,
-   "casa": "pilantra",
-   "vsOrig": "vs-09-pilantra-e-meio",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
   }
  ]
 }
