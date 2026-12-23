@@ -2,6 +2,19 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Chuva de Arroz",
+   "slug": "chuva-de-arroz",
+   "arquivo": "chuva-de-arroz-m1.mp3",
+   "seg": 174,
+   "quando": 1798046096.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/02d-chuva-de-arroz-batera-olho/Chuva de Arroz (Pré) (M2).rpp",
+   "inativa": false,
+   "casa": "chuva",
+   "vsOrig": "vs-02-chuva-de-arroz",
+   "obs": ""
+  },
+  {
    "nome": "Logo Eu",
    "slug": "logo-eu",
    "arquivo": "logo-eu-m1.mp3",
@@ -25,7 +38,7 @@
    "inativa": false,
    "casa": "papai",
    "vsOrig": "",
-   "obs": "áudio de origem trocado por um melhor: ouvir de novo"
+   "obs": "áudio de origem trocado por um melhor"
   },
   {
    "nome": "Fato Casual",
@@ -38,7 +51,7 @@
    "inativa": false,
    "casa": "fato",
    "vsOrig": "",
-   "obs": "áudio de origem trocado por um melhor: ouvir de novo"
+   "obs": "áudio de origem trocado por um melhor"
   },
   {
    "nome": "Flash",
@@ -64,7 +77,7 @@
    "inativa": false,
    "casa": "lepo",
    "vsOrig": "",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
+   "obs": "áudio de origem trocado por um melhor"
   },
   {
    "nome": "Sonho de Amor",
@@ -90,19 +103,6 @@
    "inativa": false,
    "casa": "postin",
    "vsOrig": "vs-06-postin-de-gasolina",
-   "obs": ""
-  },
-  {
-   "nome": "Chuva de Arroz",
-   "slug": "chuva-de-arroz",
-   "arquivo": "chuva-de-arroz-m1.mp3",
-   "seg": 176,
-   "quando": 1798026382.0,
-   "medida": "−9,9 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\02d-chuva-de-arroz-batera-olho\\Chuva de Arroz (Pré) (M1).rpp",
-   "inativa": false,
-   "casa": "chuva",
-   "vsOrig": "vs-02-chuva-de-arroz",
    "obs": ""
   },
   {
