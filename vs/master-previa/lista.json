@@ -2,6 +2,45 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Logo Eu",
+   "slug": "logo-eu",
+   "arquivo": "logo-eu-m1.mp3",
+   "seg": 161,
+   "quando": 1798046034.0,
+   "medida": "−9,9 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/18-logo-eu/Logo Eu (FIN efeitos v2 conferir) (M2).rpp",
+   "inativa": false,
+   "casa": "logo eu",
+   "vsOrig": "",
+   "obs": "master do Luiz (M2)"
+  },
+  {
+   "nome": "Vai Matar Papai",
+   "slug": "vai-matar-papai",
+   "arquivo": "vai-matar-papai-m1.mp3",
+   "seg": 139,
+   "quando": 1798045982.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\17-vai-matar-papai\\playback-yt\\Vai Matar Papai (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
+   "casa": "papai",
+   "vsOrig": "",
+   "obs": "áudio de origem trocado por um melhor: ouvir de novo"
+  },
+  {
+   "nome": "Fato Casual",
+   "slug": "fato-casual",
+   "arquivo": "fato-casual-m1.mp3",
+   "seg": 162,
+   "quando": 1798045770.0,
+   "medida": "−9,9 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\16-fato-casual\\Fato Casual (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
+   "casa": "fato",
+   "vsOrig": "",
+   "obs": "áudio de origem trocado por um melhor: ouvir de novo"
+  },
+  {
    "nome": "Flash",
    "slug": "flash",
    "arquivo": "flash-m1.mp3",
@@ -12,7 +51,7 @@
    "inativa": false,
    "casa": "flash",
    "vsOrig": "vs-05-flash",
-   "obs": "M2 do Luiz"
+   "obs": "master do Luiz (M2)"
   },
   {
    "nome": "Lepo Lepo",
@@ -25,7 +64,7 @@
    "inativa": false,
    "casa": "lepo",
    "vsOrig": "",
-   "obs": "áudio de origem trocado (OGG): ouvir de novo"
+   "obs": "origem em MP3 64 kbps: agudo limitado"
   },
   {
    "nome": "Sonho de Amor",
@@ -64,19 +103,6 @@
    "inativa": false,
    "casa": "chuva",
    "vsOrig": "vs-02-chuva-de-arroz",
-   "obs": ""
-  },
-  {
-   "nome": "Logo Eu",
-   "slug": "logo-eu",
-   "arquivo": "logo-eu-m1.mp3",
-   "seg": 159,
-   "quando": 1798026338.0,
-   "medida": "−9,7 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\18-logo-eu\\Logo Eu (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": false,
-   "casa": "logo eu",
-   "vsOrig": "",
    "obs": ""
   },
   {
@@ -195,32 +221,6 @@
    "casa": "olho no olho",
    "vsOrig": "vs-03-olho-no-olho",
    "obs": ""
-  },
-  {
-   "nome": "Vai Matar Papai",
-   "slug": "vai-matar-papai",
-   "arquivo": "vai-matar-papai-m1.mp3",
-   "seg": 139,
-   "quando": 1798026604.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\17-vai-matar-papai\\playback-yt\\Vai Matar Papai (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": true,
-   "casa": "papai",
-   "vsOrig": "",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
-  },
-  {
-   "nome": "Fato Casual",
-   "slug": "fato-casual",
-   "arquivo": "fato-casual-m1.mp3",
-   "seg": 162,
-   "quando": 1798026568.0,
-   "medida": "−9,9 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\16-fato-casual\\Fato Casual (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": true,
-   "casa": "fato",
-   "vsOrig": "",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
   },
   {
    "nome": "Pilantra e Meio",
