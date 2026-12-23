@@ -2,6 +2,22 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Me Apaixonei Nessa Morena",
+   "slug": "me-apaixonei-nessa-morena",
+   "arquivo": "me-apaixonei-nessa-morena-m1.mp3",
+   "seg": 168,
+   "quando": 1798048954.0,
+   "medida": "−10,6 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/07-me-apaixonei-nessa-morena/mescla/Me Apaixonei Nessa Morena (FIN efeitos v2 conferir) (M2).rpp",
+   "inativa": false,
+   "recal": [
+    "Solo abaixado"
+   ],
+   "casa": "morena",
+   "vsOrig": "",
+   "obs": "master do Luiz (M2)"
+  },
+  {
    "nome": "Vida Mais ou Menos",
    "slug": "vida-mais-ou-menos",
    "arquivo": "vida-mais-ou-menos-m1.mp3",
@@ -142,20 +158,6 @@
    "recal": [],
    "casa": "postin",
    "vsOrig": "vs-06-postin-de-gasolina",
-   "obs": ""
-  },
-  {
-   "nome": "Me Apaixonei Nessa Morena",
-   "slug": "me-apaixonei-nessa-morena",
-   "arquivo": "me-apaixonei-nessa-morena-m1.mp3",
-   "seg": 165,
-   "quando": 1798026298.0,
-   "medida": "−9,9 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\07-me-apaixonei-nessa-morena\\mescla\\Me Apaixonei Nessa Morena (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "morena",
-   "vsOrig": "",
    "obs": ""
   },
   {
