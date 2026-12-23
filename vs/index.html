@@ -193,7 +193,7 @@ function cartao(m,n){
   const v=vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
   row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));const sx=sit[m.vs||m.yt];if(sx)me.append(el("span","tag t-enviada",sx));
   i.append(el("div","name",m.nome||"Sem nome"),me);row.append(i);card.append(row);
-  if(v){
+  if(v&&!sx){
     const b=el("button","play");b.type="button";b.innerHTML=PLAY;b.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,b);row.append(b);
     card.append(botoes(v,"Baixar MP3","para ouvir","Baixar WAV","qualidade máxima"));
   }else if(m.yt){
@@ -217,7 +217,7 @@ function cartaoEdicao(m,k){
   tools.append(bt("↑","Subir",()=>mover(k,k-1),"",k===0),bt("↓","Descer",()=>mover(k,k+1),"",k===lista.length-1),t,
     bt("Tirar","Tirar",()=>{lista.splice(k,1);mexeu=true;desenhar()},"rm"));
   const v=vs[m.vs];let pb=null;
-  if(v){pb=el("button","play");pb.type="button";pb.innerHTML=PLAY;pb.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,pb)}
+  if(v&&!sit[m.vs]){pb=el("button","play");pb.type="button";pb.innerHTML=PLAY;pb.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,pb)}
   else if(m.yt){pb=el("a","play");pb.href="https://www.youtube.com/watch?v="+m.yt;pb.target="_blank";pb.rel="noopener";pb.innerHTML=PLAY;pb.setAttribute("aria-label","Ouvir "+m.nome+" no YouTube")}
   const st=el("select",m.tom?"mudou":"");st.setAttribute("aria-label","Tom de "+m.nome);
   for(let n=6;n>=-6;n--){const o=el("option",null,tomTxt(n));o.value=n;if(n===(m.tom||0))o.selected=true;st.append(o)}
