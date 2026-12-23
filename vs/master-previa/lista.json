@@ -2,6 +2,22 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Logo Eu",
+   "slug": "logo-eu",
+   "arquivo": "logo-eu-m1.mp3",
+   "seg": 161,
+   "quando": 1798049074.0,
+   "medida": "−10,3 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/18-logo-eu/Logo Eu (FIN efeitos v2 conferir) (M3).rpp",
+   "inativa": false,
+   "recal": [
+    "Solo abaixado"
+   ],
+   "casa": "logo eu",
+   "vsOrig": "",
+   "obs": "master do Luiz (M3)"
+  },
+  {
    "nome": "Me Apaixonei Nessa Morena",
    "slug": "me-apaixonei-nessa-morena",
    "arquivo": "me-apaixonei-nessa-morena-m1.mp3",
@@ -74,20 +90,6 @@
    "recal": [],
    "casa": "chuva",
    "vsOrig": "vs-02-chuva-de-arroz",
-   "obs": "master do Luiz (M2)"
-  },
-  {
-   "nome": "Logo Eu",
-   "slug": "logo-eu",
-   "arquivo": "logo-eu-m1.mp3",
-   "seg": 161,
-   "quando": 1798046034.0,
-   "medida": "−9,9 LUFS",
-   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/18-logo-eu/Logo Eu (FIN efeitos v2 conferir) (M2).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "logo eu",
-   "vsOrig": "",
    "obs": "master do Luiz (M2)"
   },
   {
