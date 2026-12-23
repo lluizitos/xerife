@@ -2,6 +2,23 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Vida Mais ou Menos",
+   "slug": "vida-mais-ou-menos",
+   "arquivo": "vida-mais-ou-menos-m1.mp3",
+   "seg": 190,
+   "quando": 1798048764.0,
+   "medida": "−10,2 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/06-vida-mais-ou-menos/Vida Mais ou Menos (FIN efeitos v2 conferir) (M3).rpp",
+   "inativa": false,
+   "recal": [
+    "Batera corrigida",
+    "Organ abaixado"
+   ],
+   "casa": "vida mais",
+   "vsOrig": "",
+   "obs": "master do Luiz (M3)"
+  },
+  {
    "nome": "Flash",
    "slug": "flash",
    "arquivo": "flash-m1.mp3",
@@ -10,6 +27,7 @@
    "medida": "−9,6 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/12b-flash-batera-baixo-olho/Flash (FIN efeitos v2 conferir) (M2).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "flash",
    "vsOrig": "vs-05-flash",
    "obs": "master do Luiz (M2)"
@@ -23,22 +41,10 @@
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "pilantra",
    "vsOrig": "vs-09-pilantra-e-meio",
    "obs": "áudio de origem trocado por um melhor"
-  },
-  {
-   "nome": "Vida Mais ou Menos",
-   "slug": "vida-mais-ou-menos",
-   "arquivo": "vida-mais-ou-menos-m1.mp3",
-   "seg": 190,
-   "quando": 1798046160.0,
-   "medida": "−10,2 LUFS",
-   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/06-vida-mais-ou-menos/Vida Mais ou Menos (FIN efeitos v2 conferir) (M2).rpp",
-   "inativa": false,
-   "casa": "vida mais",
-   "vsOrig": "",
-   "obs": "master do Luiz (M2)"
   },
   {
    "nome": "Chuva de Arroz",
@@ -49,6 +55,7 @@
    "medida": "−10,0 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/02d-chuva-de-arroz-batera-olho/Chuva de Arroz (Pré) (M2).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "chuva",
    "vsOrig": "vs-02-chuva-de-arroz",
    "obs": "master do Luiz (M2)"
@@ -62,6 +69,7 @@
    "medida": "−9,9 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/18-logo-eu/Logo Eu (FIN efeitos v2 conferir) (M2).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "logo eu",
    "vsOrig": "",
    "obs": "master do Luiz (M2)"
@@ -75,6 +83,7 @@
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\17-vai-matar-papai\\playback-yt\\Vai Matar Papai (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "papai",
    "vsOrig": "",
    "obs": "áudio de origem trocado por um melhor"
@@ -88,6 +97,7 @@
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\16-fato-casual\\Fato Casual (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "fato",
    "vsOrig": "",
    "obs": "áudio de origem trocado por um melhor"
@@ -101,6 +111,7 @@
    "medida": "−10,2 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\14-lepo-lepo\\Lepo Lepo (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "lepo",
    "vsOrig": "",
    "obs": "áudio de origem trocado por um melhor"
@@ -114,6 +125,7 @@
    "medida": "−10,1 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\01b-sonho-de-amor-batera-baixo-olho\\Sonho de Amor (batera e baixo Olho) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "sonho",
    "vsOrig": "vs-01-sonho-de-amor",
    "obs": ""
@@ -127,6 +139,7 @@
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\13b-postin-baixo-olho\\Postin de Gasolina (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "postin",
    "vsOrig": "vs-06-postin-de-gasolina",
    "obs": ""
@@ -140,6 +153,7 @@
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\07-me-apaixonei-nessa-morena\\mescla\\Me Apaixonei Nessa Morena (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "morena",
    "vsOrig": "",
    "obs": ""
@@ -153,6 +167,7 @@
    "medida": "−9,8 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/05-eu-me-apaixonei/Eu Me Apaixonei (baixo -5 dB) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "eu me apaixonei",
    "vsOrig": "",
    "obs": ""
@@ -166,6 +181,7 @@
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\04-calcinha-de-renda\\Calcinha de Renda (Fin) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "calcinha",
    "vsOrig": "",
    "obs": ""
@@ -179,6 +195,7 @@
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\03-aproveita\\Aproveita (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
+   "recal": [],
    "casa": "aproveita",
    "vsOrig": "",
    "obs": ""
@@ -192,6 +209,7 @@
    "medida": "−9,8 LUFS",
    "rpp": "",
    "inativa": false,
+   "recal": [],
    "casa": "turbinada",
    "vsOrig": "vs-08-turbinada",
    "obs": ""
@@ -205,6 +223,7 @@
    "medida": "−10,0 LUFS",
    "rpp": "",
    "inativa": false,
+   "recal": [],
    "casa": "tao linda",
    "vsOrig": "vs-07-tao-linda-e-tao-louca",
    "obs": ""
@@ -218,6 +237,7 @@
    "medida": "−10,0 LUFS",
    "rpp": "",
    "inativa": false,
+   "recal": [],
    "casa": "isca",
    "vsOrig": "vs-04-isca",
    "obs": ""
@@ -231,6 +251,7 @@
    "medida": "−9,8 LUFS",
    "rpp": "",
    "inativa": false,
+   "recal": [],
    "casa": "olho no olho",
    "vsOrig": "vs-03-olho-no-olho",
    "obs": ""

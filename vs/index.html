@@ -33,6 +33,7 @@ h2{font-family:"Barlow Condensed",sans-serif;font-size:26px;margin:30px 0 4px;le
 .meta{display:flex;gap:6px;align-items:center;margin-top:4px;flex-wrap:wrap;font-size:12.5px;color:var(--muted)}
 .tag{font-weight:600;border-radius:999px;padding:2px 9px;font-size:12px}
 .t-novo{background:var(--gold);color:#14110a;font-weight:800;text-transform:uppercase;letter-spacing:.05em;font-size:11px}
+.recal{font-size:12px;color:var(--ok);margin-top:4px}
 .t-aprovada{background:rgba(76,199,130,.15);color:var(--ok)}.t-previa{background:rgba(142,155,255,.15);color:var(--blue)}.t-finalizada{background:rgba(76,199,130,.28);color:var(--ok);font-weight:700}
 .t-enviada{background:rgba(142,155,255,.16);color:var(--blue)}
 .t-finalizando{background:rgba(230,169,58,.14);color:var(--gold)}
@@ -257,7 +258,7 @@ function cartao(m,n){
   const mk=/^vs-m1(r?)-(.+)$/.exec(m.vs||""),M=mk&&mst[mk[2]],ap=M&&!mk[1];
   const v=ap?(M.v||(M.v={nome:M.nome,ouvir:"master-previa/audio/"+M.arquivo,baixar:1})):mk?null:vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
   row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));const sx=ap?"":mk?(sit[(M&&M.vsOrig)||m.yt]||"Em ajuste"):sit[m.vs||m.yt];if(sx)me.append(el("span","tag t-enviada",sx));if(ap)me.append(el("span","tag t-finalizada","Normalizado"));else if(v&&!sx)me.append(el("span","tag t-enviada","Normalização pendente"));
-  i.append(el("div","name",m.nome||"Sem nome"),me);row.append(i);card.append(row);
+  i.append(el("div","name",m.nome||"Sem nome"),me);if(ap&&M&&M.recal&&M.recal.length)i.append(el("div","recal","Recall feito: "+M.recal.join(" · ")));row.append(i);card.append(row);
   if(v&&!sx){
     const b=el("button","play");b.type="button";b.innerHTML=PLAY;b.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,b);row.append(b);
     if(v.baixar){const bt=el("div","btns"),a=el("a","btn","Baixar MP3");a.href=v.ouvir;a.download=m.nome.replace(/[\\/:*?"<>|]/g,"")+" - VS Xerife.mp3";a.append(el("small",null,"normalizado"));bt.append(a);card.append(bt)}
