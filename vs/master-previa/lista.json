@@ -2,6 +2,19 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Vida Mais ou Menos",
+   "slug": "vida-mais-ou-menos",
+   "arquivo": "vida-mais-ou-menos-m1.mp3",
+   "seg": 190,
+   "quando": 1798046160.0,
+   "medida": "−10,2 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/06-vida-mais-ou-menos/Vida Mais ou Menos (FIN efeitos v2 conferir) (M2).rpp",
+   "inativa": false,
+   "casa": "vida mais",
+   "vsOrig": "",
+   "obs": "master do Luiz (M2)"
+  },
+  {
    "nome": "Chuva de Arroz",
    "slug": "chuva-de-arroz",
    "arquivo": "chuva-de-arroz-m1.mp3",
@@ -12,7 +25,7 @@
    "inativa": false,
    "casa": "chuva",
    "vsOrig": "vs-02-chuva-de-arroz",
-   "obs": ""
+   "obs": "master do Luiz (M2)"
   },
   {
    "nome": "Logo Eu",
@@ -115,19 +128,6 @@
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\07-me-apaixonei-nessa-morena\\mescla\\Me Apaixonei Nessa Morena (FIN efeitos v2 conferir) (M1).rpp",
    "inativa": false,
    "casa": "morena",
-   "vsOrig": "",
-   "obs": ""
-  },
-  {
-   "nome": "Vida Mais ou Menos",
-   "slug": "vida-mais-ou-menos",
-   "arquivo": "vida-mais-ou-menos-m1.mp3",
-   "seg": 190,
-   "quando": 1798026256.0,
-   "medida": "−9,9 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\06-vida-mais-ou-menos\\Vida Mais ou Menos (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": false,
-   "casa": "vida mais",
    "vsOrig": "",
    "obs": ""
   },
