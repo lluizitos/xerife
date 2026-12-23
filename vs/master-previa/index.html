@@ -31,6 +31,22 @@ h1{font-family:"Barlow Condensed",sans-serif;font-size:40px;line-height:1;margin
 audio{width:100%;height:40px}
 .nav{display:flex;gap:8px;margin-top:8px}
 .nav button{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:9px;font:inherit;font-weight:600;cursor:pointer}
+.clocks{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
+.clock{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 14px}
+.clock small{display:block;color:var(--muted);font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.clock b{font-family:"Barlow Condensed",sans-serif;font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums}
+.clock.ok b{color:#4cc782}.clock span{color:var(--muted);font-size:12.5px}
+.song{flex-wrap:wrap}.song.ap{border-color:rgba(76,199,130,.55)}.song.rp{border-color:rgba(255,122,107,.5)}
+.tag{font-weight:600;border-radius:999px;padding:2px 9px;font-size:12px;margin-left:6px}
+.t-ap{background:rgba(76,199,130,.2);color:#4cc782}.t-rp{background:rgba(255,122,107,.16);color:var(--err)}.t-novo{background:var(--gold);color:#14110a}
+.acts{flex-basis:100%;display:flex;gap:8px;margin-top:10px}
+.acts button{flex:1;border-radius:10px;padding:9px;font:inherit;font-weight:600;cursor:pointer;border:1px solid var(--line);background:#14171b;color:var(--fg)}
+.acts .sim{background:#4cc782;color:#08170e;border-color:#4cc782}.acts .nao{color:var(--err);border-color:rgba(255,122,107,.5)}
+.acts button:disabled{opacity:.5;cursor:default}
+.rpp{flex-basis:100%;display:flex;gap:8px;align-items:center;margin-top:8px;font-size:11.5px;color:var(--muted)}
+.rpp code{flex:1;min-width:0;overflow-wrap:anywhere;font-family:ui-monospace,Consolas,monospace}
+.rpp button{flex:none;background:none;border:1px solid var(--line);color:var(--fg);border-radius:8px;padding:6px 9px;font:inherit;font-size:12px;cursor:pointer}
+.msg{margin-top:10px;font-size:13px;color:var(--err);min-height:1em}
 </style>
 </head>
 <body>
@@ -38,6 +54,8 @@ audio{width:100%;height:40px}
   <div class="eyebrow">Xerife · VS do show</div>
   <h1>Prévia da master</h1>
   <div class="sub" id="sub">Carregando…</div>
+  <div class="clocks"><div class="clock"><small>Total do show</small><b id="cT">–</b><br><span id="cTn"></span></div><div class="clock ok"><small>Concluídas</small><b id="cC">–</b><br><span id="cCn"></span></div></div>
+  <div class="msg" id="msg"></div>
   <div class="list" id="list"></div>
 </div>
 <div class="bar"><div class="in">
@@ -46,19 +64,55 @@ audio{width:100%;height:40px}
   <div class="nav"><button id="prev" type="button">Anterior</button><button id="next" type="button">Próxima</button></div>
 </div></div>
 <script>
+const API="https://script.google.com/macros/s/AKfycbxB84gVMIH1AbQ4jGnEBnaK5kacSRgePgAMtxhatydv_McmRSsJimQ7pESC4QS8dwyl/exec";
 const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
-const au=document.getElementById("au"),now=document.getElementById("now");let L=[],cur=-1,cards=[];
-function tocar(i){if(i<0||i>=L.length)return;cur=i;cards.forEach((c,k)=>c.classList.toggle("on",k===i));
-  au.src="audio/"+L[i].arquivo;now.textContent=L[i].n+". "+L[i].nome;au.play().catch(()=>{})}
-document.getElementById("prev").onclick=()=>tocar(cur-1);document.getElementById("next").onclick=()=>tocar(cur+1);
-au.addEventListener("ended",()=>tocar(cur+1));
-fetch("lista.json?v="+Date.now()).then(r=>r.json()).then(d=>{
-  L=d.musicas;document.getElementById("sub").textContent=d.texto||"";
-  const list=document.getElementById("list");
-  L.forEach((m,i)=>{const c=el("div","song");c.append(el("div","n",m.n));const info=el("div","info");
-    info.append(el("div","name",m.nome));info.append(el("div","meta",m.medida||""));
-    if(m.obs)info.append(el("div","meta warn",m.obs));c.append(info);c.onclick=()=>tocar(i);list.append(c);cards.push(c)});
-}).catch(()=>{document.getElementById("sub").textContent="Não deu para carregar a lista."});
+const $=i=>document.getElementById(i),au=$("au"),now=$("now");let L=[],TOT=18,rep=null,cur=null;
+const norm=s=>String(s||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const hms=s=>{s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=s%60;return (h?h+":"+String(m).padStart(2,"0"):m)+":"+String(x).padStart(2,"0")};
+const acha=(m,r)=>(r||rep).itens.find(i=>norm(i.nome).includes(m.casa));
+const estado=m=>{const i=rep&&acha(m);if(!i)return "";return i.vs==="vs-m1-"+m.slug?"ap":i.vs==="vs-m1r-"+m.slug?"rp":""};
+function tocar(m){cur=m;au.src="audio/"+m.arquivo+"?v="+Math.round(m.quando||0);now.textContent=m.nome;au.play().catch(()=>{});desenhar()}
+function viz(d){if(!cur)return;const k=L.indexOf(cur)+d;if(k>=0&&k<L.length)tocar(L[k])}
+$("prev").onclick=()=>viz(-1);$("next").onclick=()=>viz(1);au.addEventListener("ended",()=>viz(1));
+async function ler(){const r=await (await fetch(API+"?acao=repertorio&t="+Date.now())).json();if(!r.ok||!r.repertorio)throw 0;rep=r.repertorio}
+async function marcar(m,novo,bts){
+  bts.forEach(b=>b.disabled=true);$("msg").textContent="";
+  try{for(let k=0;k<3;k++){
+    await ler();const i=acha(m);if(!i)throw "Essa música não está no repertório do site.";
+    if(novo)i.vs=novo;else if(m.vsOrig)i.vs=m.vsOrig;else delete i.vs;
+    const r=await (await fetch(API,{method:"POST",body:JSON.stringify({acao:"rep_salvar",rev:rep.rev,itens:rep.itens})})).json();
+    if(r.ok){rep=r.repertorio;desenhar();return}
+    if(r.erro!=="conflito")throw 0;
+  }throw 0}catch(e){$("msg").textContent=typeof e==="string"?e:"Não consegui salvar. Tenta de novo.";desenhar()}
+}
+function desenhar(){
+  const list=$("list");list.replaceChildren();let conc=0,nc=0;
+  L.forEach(m=>{const st=estado(m);if(st==="ap"){conc+=m.seg;nc++}
+    const c=el("div","song"+(cur===m?" on":"")+(st?" "+st:""));c.append(el("div","n",cur===m?"♪":"▶"));
+    const info=el("div","info"),nm=el("div","name",m.nome);
+    if(st)nm.append(el("span","tag t-"+st,st==="ap"?"Aprovada":"Reprovada"));
+    info.append(nm,el("div","meta",hms(m.seg)+(m.medida?" · "+m.medida:"")));
+    if(m.obs)info.append(el("div","meta warn",m.obs));c.append(info);
+    c.onclick=e=>{if(!e.target.closest("button"))tocar(m)};
+    const a=el("div","acts");
+    if(st){const b=el("button",null,st==="ap"?"Desfazer aprovação":"Desfazer reprovação");b.type="button";b.onclick=()=>marcar(m,"",[b]);a.append(b)}
+    else{const s=el("button","sim","Aprovar"),n=el("button","nao","Reprovar");s.type=n.type="button";
+      s.onclick=()=>marcar(m,"vs-m1-"+m.slug,[s,n]);n.onclick=()=>marcar(m,"vs-m1r-"+m.slug,[s,n]);a.append(s,n)}
+    if(!rep)a.querySelectorAll("button").forEach(b=>b.disabled=true);
+    c.append(a);
+    if(m.rpp){const r=el("div","rpp"),b=el("button",null,"Copiar caminho");b.type="button";
+      b.onclick=()=>navigator.clipboard.writeText(m.rpp).then(()=>{b.textContent="Copiado";setTimeout(()=>b.textContent="Copiar caminho",1500)});
+      r.append(el("code",null,m.rpp),b);c.append(r)}
+    list.append(c)});
+  if(rep){let t=0;rep.itens.forEach(i=>{const m=L.find(x=>norm(i.nome).includes(x.casa));t+=m?m.seg:(i.seg||0)});
+    $("cT").textContent=hms(t);$("cTn").textContent=rep.itens.length+" músicas";
+    $("cC").textContent=hms(conc);$("cCn").textContent=nc+(nc===1?" aprovada · ":" aprovadas · ")+Math.round(100*conc/(t||1))+"% do show"}
+}
+fetch("lista.json?v="+Date.now()).then(r=>r.json()).then(async d=>{
+  L=d.musicas;TOT=d.total||18;
+  $("sub").textContent="Master M1, todas no mesmo volume e timbre. "+L.length+" de "+TOT+" renderizadas; as mais novas ficam em cima. Aprovar joga o áudio na página do repertório.";
+  desenhar();try{await ler()}catch(e){$("msg").textContent="Não consegui ler o repertório; os botões ficam travados. Recarrega a página."}desenhar();
+}).catch(()=>{$("sub").textContent="Não deu para carregar a lista."});
 </script>
 </body>
 </html>

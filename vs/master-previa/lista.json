@@ -1,11 +1,28 @@
 {
- "texto": "Master M1 dos playbacks, todas no mesmo volume (−10 LUFS) e timbre casado. 1 de 18 prontas; as outras entram aqui conforme renderizam.",
+ "total": 18,
  "musicas": [
   {
-   "n": 1,
+   "nome": "Aproveita",
+   "slug": "aproveita",
+   "arquivo": "aproveita-m1.mp3",
+   "seg": 155,
+   "quando": 1798016718.0,
+   "medida": "−9,8 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\03-aproveita\\Aproveita (FIN efeitos v2 conferir) (M1).rpp",
+   "casa": "aproveita",
+   "vsOrig": "",
+   "obs": ""
+  },
+  {
    "nome": "Sonho de Amor",
-   "arquivo": "01-sonho-de-amor-m1.mp3",
-   "medida": "",
+   "slug": "sonho-de-amor",
+   "arquivo": "sonho-de-amor-m1.mp3",
+   "seg": 197,
+   "quando": 1798010012.0,
+   "medida": "−10,1 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\01b-sonho-de-amor-batera-baixo-olho\\Sonho de Amor (batera e baixo Olho) (M1).rpp",
+   "casa": "sonho",
+   "vsOrig": "vs-01-sonho-de-amor",
    "obs": ""
   }
  ]

@@ -187,7 +187,7 @@ audio.onpause=()=>{if(cur)cur.b.innerHTML=PLAY};
 
 const API="https://script.google.com/macros/s/AKfycbxB84gVMIH1AbQ4jGnEBnaK5kacSRgePgAMtxhatydv_McmRSsJimQ7pESC4QS8dwyl/exec";
 const GUARDA="xerife-repertorio";
-let sit={},vs={},vsOrdem=[],rep={rev:0,itens:[]},lista=[],editando=false,mexeu=false,lendo=false,pronto=false;
+let mst={},sit={},vs={},vsOrdem=[],rep={rev:0,itens:[]},lista=[],editando=false,mexeu=false,lendo=false,pronto=false;
 
 const mmss=s=>{s=Math.round(s||0);const h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,"0");return h?h+":"+String(m).padStart(2,"0")+":"+x:m+":"+x};
 function seg(t){t=String(t).trim().replace(/[.,;h ]/g,":");if(!/^\d+(:\d{1,2}){0,2}$/.test(t))return 0;const p=t.split(":").map(Number);return p.length===1?p[0]*60:p.reduce((a,b)=>a*60+b,0)}
@@ -254,12 +254,14 @@ async function enviar(f,musica,obs,ui){
   f._ok=true;ui.ok();
 }
 function cartao(m,n){
-  const v=vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
-  row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));const sx=sit[m.vs||m.yt];if(sx)me.append(el("span","tag t-enviada",sx));
+  const mk=/^vs-m1(r?)-(.+)$/.exec(m.vs||""),M=mk&&mst[mk[2]],ap=M&&!mk[1];
+  const v=ap?(M.v||(M.v={nome:M.nome,ouvir:"master-previa/audio/"+M.arquivo,baixar:1})):mk?null:vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
+  row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));const sx=ap?"":mk?(sit[(M&&M.vsOrig)||m.yt]||"Em ajuste"):sit[m.vs||m.yt];if(sx)me.append(el("span","tag t-enviada",sx));if(ap)me.append(el("span","tag t-finalizada","Master aprovada"));
   i.append(el("div","name",m.nome||"Sem nome"),me);row.append(i);card.append(row);
   if(v&&!sx){
     const b=el("button","play");b.type="button";b.innerHTML=PLAY;b.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,b);row.append(b);
-    card.append(botoes(v,"Baixar MP3","para ouvir","Baixar WAV","qualidade máxima"));
+    if(v.baixar){const bt=el("div","btns"),a=el("a","btn","Baixar MP3");a.href=v.ouvir;a.download=m.nome.replace(/[\\/:*?"<>|]/g,"")+" - VS Xerife.mp3";a.append(el("small",null,"master aprovada"));bt.append(a);card.append(bt)}
+    else card.append(botoes(v,"Baixar MP3","para ouvir","Baixar WAV","qualidade máxima"));
   }else if(m.yt){
     const bt=el("div","btns"),a=el("a","btn","Abrir no YouTube");a.href="https://www.youtube.com/watch?v="+m.yt;a.target="_blank";a.rel="noopener";bt.append(a);card.append(bt);
   }
@@ -295,7 +297,7 @@ function cartaoEdicao(m,k){
 function desenhar(){
   $("list").replaceChildren(...lista.map((m,k)=>editando?cartaoEdicao(m,k):cartao(m,k+1)));
   $("edit").hidden=$("save").hidden=!editando;$("bEditar").hidden=editando;
-  const usados=new Set(lista.map(m=>m.vs)),sobra=vsOrdem.filter(k=>!usados.has(k)),f=$("fora");f.replaceChildren();
+  const usados=new Set(lista.map(m=>{const k=/^vs-m1r?-(.+)$/.exec(m.vs||"");return k?(mst[k[1]]||{}).vsOrig:m.vs})),sobra=vsOrdem.filter(k=>!usados.has(k)),f=$("fora");f.replaceChildren();
   if(sobra.length){
     f.append(el("h2",null,"Fora do repertório"));const l=el("div","list");l.style.marginTop="10px";
     sobra.forEach(k=>{const m={nome:vs[k].nome,seg:seg(vs[k].dur),vs:k},c=cartao(m);
@@ -388,6 +390,7 @@ fetch("vs.json?v="+Date.now()).then(r=>r.json()).then(async v=>{
   t.querySelectorAll(".btn").forEach(b=>b.classList.add("gold"));$("todas").append(h,t);
   $("foot").textContent="VS atualizados em "+v.atualizado;
   try{sit=await (await fetch("status.json?v="+Date.now())).json()}catch(e){}
+  try{(await (await fetch("master-previa/lista.json?v="+Date.now())).json()).musicas.forEach(x=>mst[x.slug]=x)}catch(e){}
   let g=null;try{g=JSON.parse(localStorage.getItem(GUARDA))}catch(e){}
   aplicar(g);
   for(let k=0;k<2&&!pronto;k++)try{
