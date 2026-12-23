@@ -26,54 +26,6 @@
    "obs": ""
   },
   {
-   "nome": "Vai Matar Papai",
-   "slug": "vai-matar-papai",
-   "arquivo": "vai-matar-papai-m1.mp3",
-   "seg": 139,
-   "quando": 1798026604.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\17-vai-matar-papai\\playback-yt\\Vai Matar Papai (FIN efeitos v2 conferir) (M1).rpp",
-   "casa": "papai",
-   "vsOrig": "",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
-  },
-  {
-   "nome": "Fato Casual",
-   "slug": "fato-casual",
-   "arquivo": "fato-casual-m1.mp3",
-   "seg": 162,
-   "quando": 1798026568.0,
-   "medida": "−9,9 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\16-fato-casual\\Fato Casual (FIN efeitos v2 conferir) (M1).rpp",
-   "casa": "fato",
-   "vsOrig": "",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
-  },
-  {
-   "nome": "Lepo Lepo",
-   "slug": "lepo-lepo",
-   "arquivo": "lepo-lepo-m1.mp3",
-   "seg": 197,
-   "quando": 1798026526.0,
-   "medida": "−10,2 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\14-lepo-lepo\\Lepo Lepo (FIN efeitos v2 conferir) (M1).rpp",
-   "casa": "lepo",
-   "vsOrig": "",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
-  },
-  {
-   "nome": "Pilantra e Meio",
-   "slug": "pilantra-e-meio",
-   "arquivo": "pilantra-e-meio-m1.mp3",
-   "seg": 179,
-   "quando": 1798026478.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN efeitos v2 conferir) (M1).rpp",
-   "casa": "pilantra",
-   "vsOrig": "vs-09-pilantra-e-meio",
-   "obs": "origem em MP3 64 kbps: agudo limitado"
-  },
-  {
    "nome": "Flash",
    "slug": "flash",
    "arquivo": "flash-m1.mp3",
@@ -216,6 +168,58 @@
    "casa": "olho no olho",
    "vsOrig": "vs-03-olho-no-olho",
    "obs": ""
+  },
+  {
+   "nome": "Vai Matar Papai",
+   "slug": "vai-matar-papai",
+   "arquivo": "vai-matar-papai-m1.mp3",
+   "seg": 139,
+   "quando": 1798026604.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\17-vai-matar-papai\\playback-yt\\Vai Matar Papai (FIN efeitos v2 conferir) (M1).rpp",
+   "casa": "papai",
+   "vsOrig": "",
+   "obs": "trocando o áudio de origem por um de qualidade melhor",
+   "inativa": true
+  },
+  {
+   "nome": "Fato Casual",
+   "slug": "fato-casual",
+   "arquivo": "fato-casual-m1.mp3",
+   "seg": 162,
+   "quando": 1798026568.0,
+   "medida": "−9,9 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\16-fato-casual\\Fato Casual (FIN efeitos v2 conferir) (M1).rpp",
+   "casa": "fato",
+   "vsOrig": "",
+   "obs": "trocando o áudio de origem por um de qualidade melhor",
+   "inativa": true
+  },
+  {
+   "nome": "Lepo Lepo",
+   "slug": "lepo-lepo",
+   "arquivo": "lepo-lepo-m1.mp3",
+   "seg": 197,
+   "quando": 1798026526.0,
+   "medida": "−10,2 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\14-lepo-lepo\\Lepo Lepo (FIN efeitos v2 conferir) (M1).rpp",
+   "casa": "lepo",
+   "vsOrig": "",
+   "obs": "trocando o áudio de origem por um de qualidade melhor",
+   "inativa": true
+  },
+  {
+   "nome": "Pilantra e Meio",
+   "slug": "pilantra-e-meio",
+   "arquivo": "pilantra-e-meio-m1.mp3",
+   "seg": 179,
+   "quando": 1798026478.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN efeitos v2 conferir) (M1).rpp",
+   "casa": "pilantra",
+   "vsOrig": "vs-09-pilantra-e-meio",
+   "obs": "trocando o áudio de origem por um de qualidade melhor",
+   "inativa": true
   }
  ]
 }

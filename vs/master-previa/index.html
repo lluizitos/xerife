@@ -25,6 +25,7 @@ h1{font-family:"Barlow Condensed",sans-serif;font-size:40px;line-height:1;margin
 .name{font-weight:600;font-size:16px}
 .meta{font-size:12.5px;color:var(--muted);margin-top:3px;font-variant-numeric:tabular-nums}
 .warn{color:var(--gold)}
+.song.off{opacity:.45;cursor:default}
 .bar{position:fixed;left:0;right:0;bottom:0;background:#0d0f12;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
 .bar .in{max-width:560px;margin:0 auto}
 .now{font-weight:600;font-size:14px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
@@ -72,7 +73,7 @@ const hms=s=>{s=Math.round(s);const h=Math.floor(s/3600),m=Math.floor(s%3600/60)
 const acha=(m,r)=>(r||rep).itens.find(i=>norm(i.nome).includes(m.casa));
 const estado=m=>{const i=rep&&acha(m);if(!i)return "";return i.vs==="vs-m1-"+m.slug?"ap":i.vs==="vs-m1r-"+m.slug?"rp":""};
 function tocar(m){cur=m;au.src="audio/"+m.arquivo+"?v="+Math.round(m.quando||0);now.textContent=m.nome;au.play().catch(()=>{});desenhar()}
-function viz(d){if(!cur)return;const k=L.indexOf(cur)+d;if(k>=0&&k<L.length)tocar(L[k])}
+function viz(d){if(!cur)return;let k=L.indexOf(cur)+d;while(k>=0&&k<L.length&&L[k].inativa)k+=d;if(k>=0&&k<L.length)tocar(L[k])}
 $("prev").onclick=()=>viz(-1);$("next").onclick=()=>viz(1);au.addEventListener("ended",()=>viz(1));
 async function ler(){const r=await (await fetch(API+"?acao=repertorio&t="+Date.now())).json();if(!r.ok||!r.repertorio)throw 0;rep=r.repertorio}
 async function marcar(m,novo,bts){
@@ -87,7 +88,8 @@ async function marcar(m,novo,bts){
 }
 function desenhar(){
   const list=$("list");list.replaceChildren();let conc=0,nc=0;
-  L.forEach(m=>{const st=estado(m);if(st==="ap"){conc+=m.seg;nc++}
+  L.forEach(m=>{if(m.inativa){const c=el("div","song off");c.append(el("div","n","–"));const info=el("div","info"),nm=el("div","name",m.nome);nm.append(el("span","tag","Em correção"));info.append(nm,el("div","meta warn",m.obs||""));c.append(info);list.append(c);return}
+    const st=estado(m);if(st==="ap"){conc+=m.seg;nc++}
     const c=el("div","song"+(cur===m?" on":"")+(st?" "+st:""));c.append(el("div","n",cur===m?"♪":"▶"));
     const info=el("div","info"),nm=el("div","name",m.nome);
     if(st)nm.append(el("span","tag t-"+st,st==="ap"?"Aprovada":"Reprovada"));
