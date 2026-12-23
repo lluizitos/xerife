@@ -2,6 +2,19 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Flash",
+   "slug": "flash",
+   "arquivo": "flash-m1.mp3",
+   "seg": 158,
+   "quando": 1798046482.0,
+   "medida": "−9,6 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/12b-flash-batera-baixo-olho/Flash (FIN efeitos v2 conferir) (M2).rpp",
+   "inativa": false,
+   "casa": "flash",
+   "vsOrig": "vs-05-flash",
+   "obs": "master do Luiz (M2)"
+  },
+  {
    "nome": "Pilantra e Meio",
    "slug": "pilantra-e-meio",
    "arquivo": "pilantra-e-meio-m1.mp3",
@@ -78,19 +91,6 @@
    "casa": "fato",
    "vsOrig": "",
    "obs": "áudio de origem trocado por um melhor"
-  },
-  {
-   "nome": "Flash",
-   "slug": "flash",
-   "arquivo": "flash-m1.mp3",
-   "seg": 156,
-   "quando": 1798045500.0,
-   "medida": "−9,6 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\12b-flash-batera-baixo-olho\\Flash (FIN efeitos v2 conferir) (M2).rpp",
-   "inativa": false,
-   "casa": "flash",
-   "vsOrig": "vs-05-flash",
-   "obs": "master do Luiz (M2)"
   },
   {
    "nome": "Lepo Lepo",
