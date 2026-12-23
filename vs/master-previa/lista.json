@@ -2,6 +2,32 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Flash",
+   "slug": "flash",
+   "arquivo": "flash-m1.mp3",
+   "seg": 156,
+   "quando": 1798045500.0,
+   "medida": "−9,6 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\12b-flash-batera-baixo-olho\\Flash (FIN efeitos v2 conferir) (M2).rpp",
+   "inativa": false,
+   "casa": "flash",
+   "vsOrig": "vs-05-flash",
+   "obs": "M2 do Luiz"
+  },
+  {
+   "nome": "Lepo Lepo",
+   "slug": "lepo-lepo",
+   "arquivo": "lepo-lepo-m1.mp3",
+   "seg": 198,
+   "quando": 1798045428.0,
+   "medida": "−10,2 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\14-lepo-lepo\\Lepo Lepo (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
+   "casa": "lepo",
+   "vsOrig": "",
+   "obs": "áudio de origem trocado (OGG): ouvir de novo"
+  },
+  {
    "nome": "Sonho de Amor",
    "slug": "sonho-de-amor",
    "arquivo": "sonho-de-amor-m1.mp3",
@@ -9,6 +35,7 @@
    "quando": 1798027310.0,
    "medida": "−10,1 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\01b-sonho-de-amor-batera-baixo-olho\\Sonho de Amor (batera e baixo Olho) (M1).rpp",
+   "inativa": false,
    "casa": "sonho",
    "vsOrig": "vs-01-sonho-de-amor",
    "obs": ""
@@ -21,20 +48,9 @@
    "quando": 1798027008.0,
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\13b-postin-baixo-olho\\Postin de Gasolina (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
    "casa": "postin",
    "vsOrig": "vs-06-postin-de-gasolina",
-   "obs": ""
-  },
-  {
-   "nome": "Flash",
-   "slug": "flash",
-   "arquivo": "flash-m1.mp3",
-   "seg": 156,
-   "quando": 1798026434.0,
-   "medida": "−9,8 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\12b-flash-batera-baixo-olho\\Flash (FIN efeitos v2 conferir) (M1).rpp",
-   "casa": "flash",
-   "vsOrig": "vs-05-flash",
    "obs": ""
   },
   {
@@ -45,6 +61,7 @@
    "quando": 1798026382.0,
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\02d-chuva-de-arroz-batera-olho\\Chuva de Arroz (Pré) (M1).rpp",
+   "inativa": false,
    "casa": "chuva",
    "vsOrig": "vs-02-chuva-de-arroz",
    "obs": ""
@@ -57,6 +74,7 @@
    "quando": 1798026338.0,
    "medida": "−9,7 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\18-logo-eu\\Logo Eu (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
    "casa": "logo eu",
    "vsOrig": "",
    "obs": ""
@@ -69,6 +87,7 @@
    "quando": 1798026298.0,
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\07-me-apaixonei-nessa-morena\\mescla\\Me Apaixonei Nessa Morena (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
    "casa": "morena",
    "vsOrig": "",
    "obs": ""
@@ -81,6 +100,7 @@
    "quando": 1798026256.0,
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\06-vida-mais-ou-menos\\Vida Mais ou Menos (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
    "casa": "vida mais",
    "vsOrig": "",
    "obs": ""
@@ -93,9 +113,10 @@
    "quando": 1798026166.0,
    "medida": "−9,8 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/05-eu-me-apaixonei/Eu Me Apaixonei (baixo -5 dB) (M1).rpp",
+   "inativa": false,
    "casa": "eu me apaixonei",
    "vsOrig": "",
-   "obs": "grave (60–120 Hz) ainda 4 dB acima das outras: conferir bumbo e baixo"
+   "obs": ""
   },
   {
    "nome": "Calcinha de Renda",
@@ -105,6 +126,7 @@
    "quando": 1798026104.0,
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\04-calcinha-de-renda\\Calcinha de Renda (Fin) (M1).rpp",
+   "inativa": false,
    "casa": "calcinha",
    "vsOrig": "",
    "obs": ""
@@ -117,9 +139,10 @@
    "quando": 1798026054.0,
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\03-aproveita\\Aproveita (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
    "casa": "aproveita",
    "vsOrig": "",
-   "obs": "refeita com equilíbrio de volume e fade out: ouvir de novo"
+   "obs": ""
   },
   {
    "nome": "Turbinada",
@@ -129,6 +152,7 @@
    "quando": 1798025660.0,
    "medida": "−9,8 LUFS",
    "rpp": "",
+   "inativa": false,
    "casa": "turbinada",
    "vsOrig": "vs-08-turbinada",
    "obs": ""
@@ -141,6 +165,7 @@
    "quando": 1798025654.0,
    "medida": "−10,0 LUFS",
    "rpp": "",
+   "inativa": false,
    "casa": "tao linda",
    "vsOrig": "vs-07-tao-linda-e-tao-louca",
    "obs": ""
@@ -153,6 +178,7 @@
    "quando": 1798025642.0,
    "medida": "−10,0 LUFS",
    "rpp": "",
+   "inativa": false,
    "casa": "isca",
    "vsOrig": "vs-04-isca",
    "obs": ""
@@ -165,6 +191,7 @@
    "quando": 1798025634.0,
    "medida": "−9,8 LUFS",
    "rpp": "",
+   "inativa": false,
    "casa": "olho no olho",
    "vsOrig": "vs-03-olho-no-olho",
    "obs": ""
@@ -177,10 +204,10 @@
    "quando": 1798026604.0,
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\17-vai-matar-papai\\playback-yt\\Vai Matar Papai (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": true,
    "casa": "papai",
    "vsOrig": "",
-   "obs": "trocando o áudio de origem por um de qualidade melhor",
-   "inativa": true
+   "obs": "origem em MP3 64 kbps: agudo limitado"
   },
   {
    "nome": "Fato Casual",
@@ -190,23 +217,10 @@
    "quando": 1798026568.0,
    "medida": "−9,9 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\16-fato-casual\\Fato Casual (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": true,
    "casa": "fato",
    "vsOrig": "",
-   "obs": "trocando o áudio de origem por um de qualidade melhor",
-   "inativa": true
-  },
-  {
-   "nome": "Lepo Lepo",
-   "slug": "lepo-lepo",
-   "arquivo": "lepo-lepo-m1.mp3",
-   "seg": 197,
-   "quando": 1798026526.0,
-   "medida": "−10,2 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\14-lepo-lepo\\Lepo Lepo (FIN efeitos v2 conferir) (M1).rpp",
-   "casa": "lepo",
-   "vsOrig": "",
-   "obs": "trocando o áudio de origem por um de qualidade melhor",
-   "inativa": true
+   "obs": "origem em MP3 64 kbps: agudo limitado"
   },
   {
    "nome": "Pilantra e Meio",
@@ -216,10 +230,10 @@
    "quando": 1798026478.0,
    "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\19-pilantra-e-meio\\Pilantra e Meio (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": true,
    "casa": "pilantra",
    "vsOrig": "vs-09-pilantra-e-meio",
-   "obs": "trocando o áudio de origem por um de qualidade melhor",
-   "inativa": true
+   "obs": "origem em MP3 64 kbps: agudo limitado"
   }
  ]
 }
