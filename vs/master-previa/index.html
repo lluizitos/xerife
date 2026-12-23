@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="theme-color" content="#121417">
+<title>VS do show · prévia da master</title>
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Inter:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#121417;--card:#1b1f24;--line:#2a3038;--fg:#eef1f4;--muted:#9aa3ad;--gold:#e6a93a;--dim:#59616b;--err:#ff7a6b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:Inter,system-ui,sans-serif;font-size:15px}
+.wrap{max-width:560px;margin:0 auto;padding:18px 16px 150px}
+.eyebrow{color:var(--gold);font-weight:600;letter-spacing:.14em;text-transform:uppercase;font-size:12px}
+h1{font-family:"Barlow Condensed",sans-serif;font-size:40px;line-height:1;margin:4px 0 6px}
+.sub{color:var(--muted);font-size:14px;line-height:1.45}
+.list{display:grid;gap:8px;margin-top:18px}
+.song{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 14px;display:flex;gap:12px;align-items:center;cursor:pointer}
+.song.on{border-color:var(--gold)}
+.n{font-family:"Barlow Condensed",sans-serif;font-size:24px;color:var(--dim);width:26px;text-align:center;flex:none}
+.song.on .n{color:var(--gold)}
+.info{flex:1;min-width:0}
+.name{font-weight:600;font-size:16px}
+.meta{font-size:12.5px;color:var(--muted);margin-top:3px;font-variant-numeric:tabular-nums}
+.warn{color:var(--gold)}
+.bar{position:fixed;left:0;right:0;bottom:0;background:#0d0f12;border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom))}
+.bar .in{max-width:560px;margin:0 auto}
+.now{font-weight:600;font-size:14px;margin-bottom:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+audio{width:100%;height:40px}
+.nav{display:flex;gap:8px;margin-top:8px}
+.nav button{flex:1;background:var(--card);color:var(--fg);border:1px solid var(--line);border-radius:10px;padding:9px;font:inherit;font-weight:600;cursor:pointer}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="eyebrow">Xerife · VS do show</div>
+  <h1>Prévia da master</h1>
+  <div class="sub" id="sub">Carregando…</div>
+  <div class="list" id="list"></div>
+</div>
+<div class="bar"><div class="in">
+  <div class="now" id="now">Toque numa música</div>
+  <audio id="au" controls preload="none"></audio>
+  <div class="nav"><button id="prev" type="button">Anterior</button><button id="next" type="button">Próxima</button></div>
+</div></div>
+<script>
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const au=document.getElementById("au"),now=document.getElementById("now");let L=[],cur=-1,cards=[];
+function tocar(i){if(i<0||i>=L.length)return;cur=i;cards.forEach((c,k)=>c.classList.toggle("on",k===i));
+  au.src="audio/"+L[i].arquivo;now.textContent=L[i].n+". "+L[i].nome;au.play().catch(()=>{})}
+document.getElementById("prev").onclick=()=>tocar(cur-1);document.getElementById("next").onclick=()=>tocar(cur+1);
+au.addEventListener("ended",()=>tocar(cur+1));
+fetch("lista.json?v="+Date.now()).then(r=>r.json()).then(d=>{
+  L=d.musicas;document.getElementById("sub").textContent=d.texto||"";
+  const list=document.getElementById("list");
+  L.forEach((m,i)=>{const c=el("div","song");c.append(el("div","n",m.n));const info=el("div","info");
+    info.append(el("div","name",m.nome));info.append(el("div","meta",m.medida||""));
+    if(m.obs)info.append(el("div","meta warn",m.obs));c.append(info);c.onclick=()=>tocar(i);list.append(c);cards.push(c)});
+}).catch(()=>{document.getElementById("sub").textContent="Não deu para carregar a lista."});
+</script>
+</body>
+</html>
