@@ -2,44 +2,12 @@
  "total": 18,
  "musicas": [
   {
-   "nome": "Turbinada",
-   "slug": "turbinada",
-   "arquivo": "turbinada-m1.mp3",
-   "seg": 150,
-   "quando": 1798049584.0,
-   "medida": "−9,8 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\VS Xerife (Repertorio 19-12).rpp",
-   "inativa": false,
-   "recal": [
-    "Terça e vozes removidas"
-   ],
-   "casa": "turbinada",
-   "vsOrig": "vs-08-turbinada",
-   "obs": "M2: só instrumental, ouvir de novo"
-  },
-  {
-   "nome": "Olho no Olho",
-   "slug": "olho-no-olho",
-   "arquivo": "olho-no-olho-m1.mp3",
-   "seg": 150,
-   "quando": 1798049502.0,
-   "medida": "−9,8 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\VS Xerife (Repertorio 19-12).rpp",
-   "inativa": false,
-   "recal": [
-    "Removi a contagem do início e abaixei o delay"
-   ],
-   "casa": "olho no olho",
-   "vsOrig": "vs-03-olho-no-olho",
-   "obs": "master do Luiz (M2)"
-  },
-  {
    "nome": "Flash",
    "slug": "flash",
    "arquivo": "flash-m1.mp3",
    "seg": 155,
-   "quando": 1798049156.0,
-   "medida": "−9,7 LUFS",
+   "quando": 1798055350.0,
+   "medida": "−10,0 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/12b-flash-batera-baixo-olho/Flash (FIN efeitos v2 conferir) (M3).rpp",
    "inativa": false,
    "recal": [
@@ -54,8 +22,8 @@
    "slug": "logo-eu",
    "arquivo": "logo-eu-m1.mp3",
    "seg": 161,
-   "quando": 1798049074.0,
-   "medida": "−10,3 LUFS",
+   "quando": 1798055326.0,
+   "medida": "−10,0 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/18-logo-eu/Logo Eu (FIN efeitos v2 conferir) (M3).rpp",
    "inativa": false,
    "recal": [
@@ -66,12 +34,42 @@
    "obs": "master do Luiz (M3)"
   },
   {
+   "nome": "Aproveita",
+   "slug": "aproveita",
+   "arquivo": "aproveita-m1.mp3",
+   "seg": 155,
+   "quando": 1798055326.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\03-aproveita\\Aproveita (FIN efeitos v2 conferir) (M1).rpp",
+   "inativa": false,
+   "recal": [],
+   "casa": "aproveita",
+   "vsOrig": "",
+   "obs": ""
+  },
+  {
+   "nome": "Turbinada",
+   "slug": "turbinada",
+   "arquivo": "turbinada-m1.mp3",
+   "seg": 150,
+   "quando": 1798055304.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\VS Xerife (Repertorio 19-12).rpp",
+   "inativa": false,
+   "recal": [
+    "Terça e vozes removidas"
+   ],
+   "casa": "turbinada",
+   "vsOrig": "vs-08-turbinada",
+   "obs": "M2: só instrumental, ouvir de novo"
+  },
+  {
    "nome": "Me Apaixonei Nessa Morena",
    "slug": "me-apaixonei-nessa-morena",
    "arquivo": "me-apaixonei-nessa-morena-m1.mp3",
    "seg": 168,
-   "quando": 1798048954.0,
-   "medida": "−10,6 LUFS",
+   "quando": 1798055304.0,
+   "medida": "−10,0 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/07-me-apaixonei-nessa-morena/mescla/Me Apaixonei Nessa Morena (FIN efeitos v2 conferir) (M2).rpp",
    "inativa": false,
    "recal": [
@@ -82,12 +80,28 @@
    "obs": "master do Luiz (M2)"
   },
   {
+   "nome": "Olho no Olho",
+   "slug": "olho-no-olho",
+   "arquivo": "olho-no-olho-m1.mp3",
+   "seg": 150,
+   "quando": 1798055286.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\VS Xerife (Repertorio 19-12).rpp",
+   "inativa": false,
+   "recal": [
+    "Removi a contagem do início e abaixei o delay"
+   ],
+   "casa": "olho no olho",
+   "vsOrig": "vs-03-olho-no-olho",
+   "obs": "master do Luiz (M2)"
+  },
+  {
    "nome": "Vida Mais ou Menos",
    "slug": "vida-mais-ou-menos",
    "arquivo": "vida-mais-ou-menos-m1.mp3",
    "seg": 190,
-   "quando": 1798048764.0,
-   "medida": "−10,2 LUFS",
+   "quando": 1798055274.0,
+   "medida": "−10,0 LUFS",
    "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/06-vida-mais-ou-menos/Vida Mais ou Menos (FIN efeitos v2 conferir) (M3).rpp",
    "inativa": false,
    "recal": [
@@ -97,6 +111,20 @@
    "casa": "vida mais",
    "vsOrig": "",
    "obs": "master do Luiz (M3)"
+  },
+  {
+   "nome": "Eu Me Apaixonei",
+   "slug": "eu-me-apaixonei",
+   "arquivo": "eu-me-apaixonei-m1.mp3",
+   "seg": 190,
+   "quando": 1798055266.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/05-eu-me-apaixonei/Eu Me Apaixonei (baixo -5 dB) (M1).rpp",
+   "inativa": false,
+   "recal": [],
+   "casa": "eu me apaixonei",
+   "vsOrig": "",
+   "obs": ""
   },
   {
    "nome": "Pilantra e Meio",
@@ -197,20 +225,6 @@
    "obs": ""
   },
   {
-   "nome": "Eu Me Apaixonei",
-   "slug": "eu-me-apaixonei",
-   "arquivo": "eu-me-apaixonei-m1.mp3",
-   "seg": 190,
-   "quando": 1798026166.0,
-   "medida": "−9,8 LUFS",
-   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/05-eu-me-apaixonei/Eu Me Apaixonei (baixo -5 dB) (M1).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "eu me apaixonei",
-   "vsOrig": "",
-   "obs": ""
-  },
-  {
    "nome": "Calcinha de Renda",
    "slug": "calcinha-de-renda",
    "arquivo": "calcinha-de-renda-m1.mp3",
@@ -221,20 +235,6 @@
    "inativa": false,
    "recal": [],
    "casa": "calcinha",
-   "vsOrig": "",
-   "obs": ""
-  },
-  {
-   "nome": "Aproveita",
-   "slug": "aproveita",
-   "arquivo": "aproveita-m1.mp3",
-   "seg": 155,
-   "quando": 1798026054.0,
-   "medida": "−9,9 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\03-aproveita\\Aproveita (FIN efeitos v2 conferir) (M1).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "aproveita",
    "vsOrig": "",
    "obs": ""
   },
