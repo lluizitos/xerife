@@ -2,6 +2,22 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Flash",
+   "slug": "flash",
+   "arquivo": "flash-m1.mp3",
+   "seg": 155,
+   "quando": 1798049156.0,
+   "medida": "−9,7 LUFS",
+   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/12b-flash-batera-baixo-olho/Flash (FIN efeitos v2 conferir) (M3).rpp",
+   "inativa": false,
+   "recal": [
+    "Sax abaixado 1 dB"
+   ],
+   "casa": "flash",
+   "vsOrig": "vs-05-flash",
+   "obs": "master do Luiz (M3)"
+  },
+  {
    "nome": "Logo Eu",
    "slug": "logo-eu",
    "arquivo": "logo-eu-m1.mp3",
@@ -49,20 +65,6 @@
    "casa": "vida mais",
    "vsOrig": "",
    "obs": "master do Luiz (M3)"
-  },
-  {
-   "nome": "Flash",
-   "slug": "flash",
-   "arquivo": "flash-m1.mp3",
-   "seg": 158,
-   "quando": 1798046482.0,
-   "medida": "−9,6 LUFS",
-   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/12b-flash-batera-baixo-olho/Flash (FIN efeitos v2 conferir) (M2).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "flash",
-   "vsOrig": "vs-05-flash",
-   "obs": "master do Luiz (M2)"
   },
   {
    "nome": "Pilantra e Meio",
