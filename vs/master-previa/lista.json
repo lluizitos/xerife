@@ -31,7 +31,7 @@
    ],
    "casa": "chuva",
    "vsOrig": "vs-02-chuva-de-arroz",
-   "obs": "master do Luiz (M2)"
+   "obs": "master do Luiz (M3)"
   },
   {
    "nome": "Sonho de Amor",
@@ -48,6 +48,22 @@
    "casa": "sonho",
    "vsOrig": "vs-01-sonho-de-amor",
    "obs": ""
+  },
+  {
+   "nome": "Olho no Olho",
+   "slug": "olho-no-olho",
+   "arquivo": "olho-no-olho-m1.mp3",
+   "seg": 150,
+   "quando": 1798063846.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\_port_olho_m9\\playback\\Olho no Olho (M9) - Playback delay -3 dB.rpp",
+   "inativa": false,
+   "recal": [
+    "Removi a contagem do início e abaixei o delay"
+   ],
+   "casa": "olho no olho",
+   "vsOrig": "vs-03-olho-no-olho",
+   "obs": "master do Luiz (M3)"
   },
   {
    "nome": "Lepo Lepo",
@@ -173,22 +189,6 @@
    ],
    "casa": "morena",
    "vsOrig": "",
-   "obs": "master do Luiz (M2)"
-  },
-  {
-   "nome": "Olho no Olho",
-   "slug": "olho-no-olho",
-   "arquivo": "olho-no-olho-m1.mp3",
-   "seg": 150,
-   "quando": 1798055286.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\VS Xerife (Repertorio 19-12).rpp",
-   "inativa": false,
-   "recal": [
-    "Removi a contagem do início e abaixei o delay"
-   ],
-   "casa": "olho no olho",
-   "vsOrig": "vs-03-olho-no-olho",
    "obs": "master do Luiz (M2)"
   },
   {
