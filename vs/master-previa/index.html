@@ -103,7 +103,7 @@ function desenhar(){
     else{const s=el("button","sim","Aprovar"),n=el("button","nao","Reprovar");s.type=n.type="button";
       s.onclick=()=>marcar(m,"vs-m1-"+m.slug,[s,n]);n.onclick=()=>marcar(m,"vs-m1r-"+m.slug,[s,n]);a.append(s,n)}
     if(!rep)a.querySelectorAll("button").forEach(b=>b.disabled=true);
-    c.append(a);
+    if(!rep||acha(m))c.append(a);
     if(m.rpp){const r=el("div","rpp"),b=el("button",null,"Copiar caminho");b.type="button";
       b.onclick=()=>navigator.clipboard.writeText(m.rpp).then(()=>{b.textContent="Copiado";setTimeout(()=>b.textContent="Copiar caminho",1500)});
       r.append(el("code",null,m.rpp),b);c.append(r)}
@@ -114,7 +114,7 @@ function desenhar(){
 }
 fetch("lista.json?v="+Date.now()).then(r=>r.json()).then(async d=>{
   L=d.musicas;TOT=d.total||18;
-  $("sub").textContent="Master M1, todas no mesmo volume e timbre. "+L.length+" de "+TOT+" renderizadas; as mais novas ficam em cima. Aprovar joga o áudio na página do repertório.";
+  $("sub").textContent="Master M1, todas no mesmo volume e timbre. "+L.filter(m=>!m.topo).length+" de "+TOT+" renderizadas; as mais novas ficam em cima. Aprovar joga o áudio na página do repertório.";
   desenhar();try{await ler()}catch(e){$("msg").textContent="Não consegui ler o repertório; os botões ficam travados. Recarrega a página."}desenhar();
 }).catch(()=>{$("sub").textContent="Não deu para carregar a lista."});
 </script>

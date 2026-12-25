@@ -2,6 +2,21 @@
  "total": 18,
  "musicas": [
   {
+   "nome": "Intro - Chuva de Arroz",
+   "slug": "intro-chuva-de-arroz",
+   "arquivo": "intro-chuva-de-arroz-m1.mp3",
+   "seg": 235,
+   "quando": 1798157200,
+   "medida": "−10,4 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\Intro - Chuva de Arroz\\Intro - Chuva de Arroz.rpp",
+   "inativa": false,
+   "recal": [],
+   "casa": "intro - chuva",
+   "vsOrig": "",
+   "obs": "",
+   "topo": true
+  },
+  {
    "nome": "Postin de Gasolina",
    "slug": "postin-de-gasolina",
    "arquivo": "postin-de-gasolina-m1.mp3",
