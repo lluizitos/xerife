@@ -6,15 +6,18 @@
    "slug": "intro-chuva-de-arroz",
    "arquivo": "intro-chuva-de-arroz-m1.mp3",
    "seg": 235,
-   "quando": 1798157200,
-   "medida": "−10,4 LUFS",
+   "quando": 1798159634,
+   "medida": "−10,0 LUFS",
    "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\Intro - Chuva de Arroz\\Intro - Chuva de Arroz.rpp",
-   "inativa": true,
-   "recal": [],
+   "inativa": false,
+   "recal": [
+    "Grave restaurado"
+   ],
    "casa": "intro - chuva",
    "vsOrig": "vs-02-chuva-de-arroz",
-   "obs": "áudio novo a caminho",
-   "topo": true
+   "obs": "",
+   "topo": true,
+   "wav": "10as6MVU6m66wVo_4PsRRS11dWD0iv4Dd"
   },
   {
    "nome": "Postin de Gasolina",
@@ -30,7 +33,8 @@
    ],
    "casa": "postin",
    "vsOrig": "vs-06-postin-de-gasolina",
-   "obs": ""
+   "obs": "",
+   "wav": "1PpGLR7XRDA_4eN50rl2jfeV_lMNMk2pr"
   },
   {
    "nome": "Sonho de Amor",
@@ -46,7 +50,8 @@
    ],
    "casa": "sonho",
    "vsOrig": "vs-01-sonho-de-amor",
-   "obs": ""
+   "obs": "",
+   "wav": "19MxASXT--9Edhs4Ivx5_02eKqoXx1iJI"
   },
   {
    "nome": "Olho no Olho",
@@ -62,7 +67,8 @@
    ],
    "casa": "olho no olho",
    "vsOrig": "vs-03-olho-no-olho",
-   "obs": "master do Luiz (M3)"
+   "obs": "master do Luiz (M3)",
+   "wav": "1JKJlXK5XqTGsIQk8kQX3rn5KP_XtJZzp"
   },
   {
    "nome": "Lepo Lepo",
@@ -78,7 +84,8 @@
    ],
    "casa": "lepo",
    "vsOrig": "",
-   "obs": "M2: ouvir de novo"
+   "obs": "M2: ouvir de novo",
+   "wav": "1fZW0WnfCLlWpHOAVjyjlocDkESMNQShj"
   },
   {
    "nome": "Pilantra e Meio",
@@ -94,7 +101,8 @@
    ],
    "casa": "pilantra",
    "vsOrig": "vs-09-pilantra-e-meio",
-   "obs": "M2: ouvir de novo"
+   "obs": "M2: ouvir de novo",
+   "wav": "1C9BLd3c3Z0ru-_hmRNOMvkwc5gAaorAi"
   },
   {
    "nome": "Tão Linda e Tão Louca",
@@ -110,7 +118,8 @@
    ],
    "casa": "tao linda",
    "vsOrig": "vs-07-tao-linda-e-tao-louca",
-   "obs": "M2: ouvir de novo"
+   "obs": "M2: ouvir de novo",
+   "wav": "1mPg4kVv0SfZgwqy6_vN4yV0Jh4lyPrRV"
   },
   {
    "nome": "Flash",
@@ -126,7 +135,8 @@
    ],
    "casa": "flash",
    "vsOrig": "vs-05-flash",
-   "obs": "master do Luiz (M3)"
+   "obs": "master do Luiz (M3)",
+   "wav": "1VkHcsmZQzBUvXqriFDetGMFghEvSNNH-"
   },
   {
    "nome": "Logo Eu",
@@ -142,7 +152,8 @@
    ],
    "casa": "logo eu",
    "vsOrig": "",
-   "obs": "master do Luiz (M3)"
+   "obs": "master do Luiz (M3)",
+   "wav": "1dIZJuU_M9Vd7crTV59-1zfojPHMKnqhg"
   },
   {
    "nome": "Aproveita",
@@ -156,7 +167,8 @@
    "recal": [],
    "casa": "aproveita",
    "vsOrig": "",
-   "obs": ""
+   "obs": "",
+   "wav": "1WUIy8cXKJvJP31Lx4Fi8knyVcxsrVxzj"
   },
   {
    "nome": "Turbinada",
@@ -172,7 +184,8 @@
    ],
    "casa": "turbinada",
    "vsOrig": "vs-08-turbinada",
-   "obs": "M2: só instrumental, ouvir de novo"
+   "obs": "M2: só instrumental, ouvir de novo",
+   "wav": "1WUVOypM8wGD4nmUD452YjbVbVcWdGOS3"
   },
   {
    "nome": "Me Apaixonei Nessa Morena",
@@ -188,7 +201,8 @@
    ],
    "casa": "morena",
    "vsOrig": "",
-   "obs": "master do Luiz (M2)"
+   "obs": "master do Luiz (M2)",
+   "wav": "147EGIbfAhpNGTEmEM-9Di09huH38n6B0"
   },
   {
    "nome": "Vida Mais ou Menos",
@@ -205,7 +219,8 @@
    ],
    "casa": "vida mais",
    "vsOrig": "",
-   "obs": "master do Luiz (M3)"
+   "obs": "master do Luiz (M3)",
+   "wav": "1pNucaXH4AeOC8EEHREKi3AT81Q-orirQ"
   },
   {
    "nome": "Eu Me Apaixonei",
@@ -219,7 +234,8 @@
    "recal": [],
    "casa": "eu me apaixonei",
    "vsOrig": "",
-   "obs": ""
+   "obs": "",
+   "wav": "17990FW8RKhOaUGLzB5AHvUZKGdaK7EdR"
   },
   {
    "nome": "Vai Matar Papai",
@@ -233,7 +249,8 @@
    "recal": [],
    "casa": "papai",
    "vsOrig": "",
-   "obs": "áudio de origem trocado por um melhor"
+   "obs": "áudio de origem trocado por um melhor",
+   "wav": "1xqcaA5j-OnlY6RqXH7nR9zc51h-5V3-H"
   },
   {
    "nome": "Fato Casual",
@@ -247,7 +264,8 @@
    "recal": [],
    "casa": "fato",
    "vsOrig": "",
-   "obs": "áudio de origem trocado por um melhor"
+   "obs": "áudio de origem trocado por um melhor",
+   "wav": "1Ti-NTAEAREq4ZeVQnaiCelboy5uVIM9A"
   },
   {
    "nome": "Calcinha de Renda",
@@ -261,7 +279,8 @@
    "recal": [],
    "casa": "calcinha",
    "vsOrig": "",
-   "obs": ""
+   "obs": "",
+   "wav": "1n0poWtiTwH0EmlP5dKFjiVE5grwQIZCg"
   },
   {
    "nome": "Isca",
@@ -275,7 +294,8 @@
    "recal": [],
    "casa": "isca",
    "vsOrig": "vs-04-isca",
-   "obs": ""
+   "obs": "",
+   "wav": "1vtPlANdEgqFqTSCLuclhOJ6VUgOgG0O7"
   }
  ]
 }

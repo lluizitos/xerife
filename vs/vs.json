@@ -1,12 +1,6 @@
 {
   "atualizado": "19/12/2026",
   "nome": "VS do Show",
-  "todas": {
-    "mp3": "1zpC2LRzxnI_ZJ6vR3l1-GhuVPpvCaAPQ",
-    "wav": "1HffmA8KE1E6gFQCGdb7MhBWkfkthVylc",
-    "mp3_tam": "58 MB, zip",
-    "wav_tam": "412 MB, zip"
-  },
   "itens": [
     {
       "n": 1,
@@ -80,5 +74,11 @@
       "wav": "1rERqqFbRzB-ZVzVdZOWsEZlSfJzLCUcB",
       "ouvir": "../audio/vs-09-pilantra-e-meio.mp3"
     }
-  ]
+  ],
+  "todas_antigo_19_12": {
+    "mp3": "1zpC2LRzxnI_ZJ6vR3l1-GhuVPpvCaAPQ",
+    "wav": "1HffmA8KE1E6gFQCGdb7MhBWkfkthVylc",
+    "mp3_tam": "58 MB, zip",
+    "wav_tam": "412 MB, zip"
+  }
 }

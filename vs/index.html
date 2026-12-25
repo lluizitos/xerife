@@ -256,12 +256,12 @@ async function enviar(f,musica,obs,ui){
 }
 function cartao(m,n){
   const mk=/^vs-m1(r?)-(.+)$/.exec(m.vs||""),M=mk&&mst[mk[2]],ap=M&&!mk[1]&&!M.inativa;
-  const v=ap?(M.v||(M.v={nome:M.nome,ouvir:"master-previa/audio/"+M.arquivo,baixar:1})):mk?null:vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
+  const v=ap?(M.v||(M.v={nome:M.nome,ouvir:"master-previa/audio/"+M.arquivo+"?v="+Math.round(M.quando||0),baixar:1,wav:M.wav})):mk?null:vs[m.vs],card=el("div","song"),row=el("div","row"),i=el("div","info"),me=el("div","meta");
   row.append(el("div","n",n||"–"));me.append(el("span",null,m.seg?mmss(m.seg):"sem tempo"));if(m.tom)me.append(el("span","tag t-finalizando",tomTxt(m.tom)));const sx=ap?"":M&&M.inativa?"Em ajuste":mk?(sit[(M&&M.vsOrig)||m.yt]||"Em ajuste"):sit[m.vs||m.yt];if(sx)me.append(el("span","tag t-enviada",sx));if(ap)me.append(el("span","tag t-finalizada","Normalizado"));else if(v&&!sx)me.append(el("span","tag t-enviada","Normalização pendente"));
   i.append(el("div","name",m.nome||"Sem nome"),me);if(ap&&M&&M.recal&&M.recal.length)i.append(el("div","recal","Recall feito: "+M.recal.join(" · ")));row.append(i);card.append(row);
   if(v&&!sx){
     const b=el("button","play");b.type="button";b.innerHTML=PLAY;b.setAttribute("aria-label","Ouvir "+v.nome);ligaAudio(v,card,b);row.append(b);
-    if(v.baixar){const bt=el("div","btns"),a=el("a","btn","Baixar MP3");a.href=v.ouvir;a.download=m.nome.replace(/[\\/:*?"<>|]/g,"")+" - VS Xerife.mp3";a.append(el("small",null,"normalizado"));bt.append(a);card.append(bt)}
+    if(v.baixar){const bt=el("div","btns"),a=el("a","btn","Baixar MP3");a.href=v.ouvir;a.download=m.nome.replace(/[\\/:*?"<>|]/g,"")+" - VS Xerife.mp3";a.append(el("small",null,v.wav?"para ouvir":"normalizado"));bt.append(a);if(v.wav){const w=el("a","btn","Baixar WAV");w.href=dl(v.wav);w.rel="noopener";w.append(el("small",null,"qualidade máxima"));bt.append(w)}card.append(bt)}
     else card.append(botoes(v,"Baixar MP3","para ouvir","Baixar WAV","qualidade máxima"));
   }else if(m.yt){
     const bt=el("div","btns"),a=el("a","btn","Abrir no YouTube");a.href="https://www.youtube.com/watch?v="+m.yt;a.target="_blank";a.rel="noopener";bt.append(a);card.append(bt);
@@ -388,9 +388,9 @@ function guardar(r){try{localStorage.setItem(GUARDA,JSON.stringify(r))}catch(e){
 
 fetch("vs.json?v="+Date.now()).then(r=>r.json()).then(async v=>{
   v.itens.forEach(m=>{const k=m.ouvir.match(/(vs-[^/]+)\.mp3$/)[1];vs[k]=m;vsOrdem.push(k)});
-  const h=el("h2",null,"Baixar os VS prontos"),t=botoes(v.todas,"Todas em MP3",v.todas.mp3_tam,"Todas em WAV",v.todas.wav_tam);
-  t.querySelectorAll(".btn").forEach(b=>b.classList.add("gold"));$("todas").append(h,t);
-  $("foot").textContent="VS atualizados em "+v.atualizado;
+  if(v.todas){const h=el("h2",null,"Baixar os VS prontos"),t=botoes(v.todas,"Todas em MP3",v.todas.mp3_tam,"Todas em WAV",v.todas.wav_tam);
+  t.querySelectorAll(".btn").forEach(b=>b.classList.add("gold"));$("todas").append(h,t);}
+  if(v.todas)$("foot").textContent="VS atualizados em "+v.atualizado;
   try{sit=await (await fetch("status.json?v="+Date.now())).json()}catch(e){}
   try{(await (await fetch("master-previa/lista.json?v="+Date.now())).json()).musicas.forEach(x=>mst[x.slug]=x)}catch(e){}
   let g=null;try{g=JSON.parse(localStorage.getItem(GUARDA))}catch(e){}
