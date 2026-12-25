@@ -12,7 +12,7 @@
    "inativa": false,
    "recal": [],
    "casa": "intro - chuva",
-   "vsOrig": "",
+   "vsOrig": "vs-02-chuva-de-arroz",
    "obs": "",
    "topo": true
   },
@@ -31,22 +31,6 @@
    "casa": "postin",
    "vsOrig": "vs-06-postin-de-gasolina",
    "obs": ""
-  },
-  {
-   "nome": "Chuva de Arroz",
-   "slug": "chuva-de-arroz",
-   "arquivo": "chuva-de-arroz-m1.mp3",
-   "seg": 174,
-   "quando": 1798065746.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\02d-chuva-de-arroz-batera-olho\\Chuva de Arroz (Pré) (M3).rpp",
-   "inativa": false,
-   "recal": [
-    "Baixo abaixado 2 dB"
-   ],
-   "casa": "chuva",
-   "vsOrig": "vs-02-chuva-de-arroz",
-   "obs": "master do Luiz (M3)"
   },
   {
    "nome": "Sonho de Amor",
