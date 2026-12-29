@@ -1,0 +1,16 @@
+{
+ "itens": [
+  {
+   "nome": "Turbinada",
+   "artista": "Xerife",
+   "bpm": 132,
+   "compasso": "4/4",
+   "duracao": "2:32",
+   "sem": "Baixo",
+   "aviso": "Esta versão está sem o baixo.",
+   "mp3": "audio/gravacao-turbinada-sem-baixo.mp3",
+   "wav": "1u8zZqMKc0C_ZsbIKQcdonaj6yQcaSvbM",
+   "arquivo": "Turbinada Xerife (Sem Baixo) - 132 BPM"
+  }
+ ]
+}
