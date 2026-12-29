@@ -1,5 +1,5 @@
 {
- "total": 18,
+ "total": 19,
  "musicas": [
   {
    "nome": "Intro - Chuva de Arroz",
@@ -18,6 +18,36 @@
    "obs": "",
    "topo": true,
    "wav": "10as6MVU6m66wVo_4PsRRS11dWD0iv4Dd"
+  },
+  {
+   "nome": "Bloco Funk",
+   "slug": "bloco-funk",
+   "arquivo": "bloco-funk-m1.mp3",
+   "seg": 277,
+   "quando": 1798576762.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\Bloco Funk\\Bloco Funk (M1).rpp",
+   "inativa": false,
+   "recal": [],
+   "casa": "bloco funk",
+   "vsOrig": "",
+   "obs": "",
+   "wav": "1JcEa8bJmTAwgwujMATjqfyxeCXT-xZDw"
+  },
+  {
+   "nome": "Eu Me Apaixonei",
+   "slug": "eu-me-apaixonei",
+   "arquivo": "eu-me-apaixonei-m1.mp3",
+   "seg": 141,
+   "quando": 1798576382.0,
+   "medida": "−10,0 LUFS",
+   "rpp": "E:\\Projetos SSD2\\Xerife\\VS Show\\prep\\05-eu-me-apaixonei\\Eu Me Apaixonei (baixo -5 dB) (M1).rpp",
+   "inativa": false,
+   "recal": [],
+   "casa": "eu me apaixonei",
+   "vsOrig": "",
+   "obs": "",
+   "wav": "17990FW8RKhOaUGLzB5AHvUZKGdaK7EdR"
   },
   {
    "nome": "Postin de Gasolina",
@@ -221,21 +251,6 @@
    "vsOrig": "",
    "obs": "master do Luiz (M3)",
    "wav": "1pNucaXH4AeOC8EEHREKi3AT81Q-orirQ"
-  },
-  {
-   "nome": "Eu Me Apaixonei",
-   "slug": "eu-me-apaixonei",
-   "arquivo": "eu-me-apaixonei-m1.mp3",
-   "seg": 190,
-   "quando": 1798055266.0,
-   "medida": "−10,0 LUFS",
-   "rpp": "E:/Projetos SSD2/Xerife/VS Show/prep/05-eu-me-apaixonei/Eu Me Apaixonei (baixo -5 dB) (M1).rpp",
-   "inativa": false,
-   "recal": [],
-   "casa": "eu me apaixonei",
-   "vsOrig": "",
-   "obs": "",
-   "wav": "17990FW8RKhOaUGLzB5AHvUZKGdaK7EdR"
   },
   {
    "nome": "Vai Matar Papai",

@@ -299,10 +299,11 @@ function desenhar(){
   const norm=m=>{const k=/^vs-m1-(.+)$/.exec(m.vs||"");return k&&mst[k[1]]?0:1};
   $("list").replaceChildren(...(editando?lista.map((m,k)=>cartaoEdicao(m,k)):lista.slice().sort((a,b)=>norm(a)-norm(b)).map((m,k)=>cartao(m,k+1))));
   $("edit").hidden=$("save").hidden=!editando;$("bEditar").hidden=editando;
-  const usados=new Set(lista.map(m=>{const k=/^vs-m1r?-(.+)$/.exec(m.vs||"");return k?(mst[k[1]]||{}).vsOrig:m.vs})),sobra=vsOrdem.filter(k=>!usados.has(k)),f=$("fora");f.replaceChildren();
+  const usados=new Set(lista.map(m=>{const k=/^vs-m1r?-(.+)$/.exec(m.vs||"");return k?(mst[k[1]]||{}).vsOrig:m.vs})),naLista=new Set(lista.map(m=>(/^vs-m1r?-(.+)$/.exec(m.vs||"")||[])[1])),prontas=Object.values(mst).filter(x=>!x.inativa&&!naLista.has(x.slug)),deMst=new Set(Object.values(mst).map(x=>x.vsOrig)),
+    sobra=prontas.map(x=>({nome:x.nome,seg:x.seg,vs:"vs-m1-"+x.slug})).concat(vsOrdem.filter(k=>!usados.has(k)&&!deMst.has(k)).map(k=>({nome:vs[k].nome,seg:seg(vs[k].dur),vs:k}))),f=$("fora");f.replaceChildren();
   if(sobra.length){
     f.append(el("h2",null,"Fora do repertório"));const l=el("div","list");l.style.marginTop="10px";
-    sobra.forEach(k=>{const m={nome:vs[k].nome,seg:seg(vs[k].dur),vs:k},c=cartao(m);
+    sobra.forEach(m=>{const c=cartao(m);
       if(editando){const b=el("button","btn","Colocar no repertório");b.type="button";b.onclick=()=>{lista.push(m);mexeu=true;desenhar()};const d=el("div","btns");d.append(b);c.append(d)}
       l.append(c)});f.append(l);
   }
